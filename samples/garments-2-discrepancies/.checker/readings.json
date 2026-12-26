@@ -1,0 +1,1137 @@
+{
+ "present": "2026-11-09",
+ "credit": {
+  "hash": "83878000c1c05133",
+  "id": "115b6d52cd5571eb",
+  "reading": {
+   "facts": [
+    {
+     "field": "number",
+     "value": "ALB/ILC/26/07731",
+     "words": ":20: ALB/ILC/26/07731"
+    },
+    {
+     "field": "issue_date",
+     "value": "2026-09-03",
+     "words": ":31C: 260903"
+    },
+    {
+     "field": "rules",
+     "value": "UCP LATEST VERSION",
+     "words": ":40E: UCP LATEST VERSION"
+    },
+    {
+     "field": "expiry_date",
+     "value": "2026-11-30",
+     "words": ":31D: 261130 BANGLADESH"
+    },
+    {
+     "field": "expiry_place",
+     "value": "BANGLADESH",
+     "words": ":31D: 261130 BANGLADESH"
+    },
+    {
+     "field": "expiry_country",
+     "value": "BD",
+     "words": ":31D: 261130 BANGLADESH"
+    },
+    {
+     "field": "applicant",
+     "value": "HARROWGATE & FINCH CLOTHING LIMITED",
+     "words": ":50: HARROWGATE & FINCH CLOTHING LIMITED"
+    },
+    {
+     "field": "applicant_country",
+     "value": "GB",
+     "words": "UNITED KINGDOM"
+    },
+    {
+     "field": "beneficiary",
+     "value": "RUPSHA RIVERSIDE KNITWEARS LTD.",
+     "words": ":59: RUPSHA RIVERSIDE KNITWEARS LTD."
+    },
+    {
+     "field": "beneficiary_country",
+     "value": "BD",
+     "words": "DHAKA 1349, BANGLADESH"
+    },
+    {
+     "field": "issuing_bank",
+     "value": "ALBION MERCANTILE BANK PLC",
+     "words": "FROM: ALMBGB20XXX ALBION MERCANTILE BANK PLC, LONDON"
+    },
+    {
+     "field": "advising_bank",
+     "value": "DELTA EXPORT BANK LIMITED",
+     "words": "TO: DEXBBDD0XXX DELTA EXPORT BANK LIMITED, DHAKA"
+    },
+    {
+     "field": "currency",
+     "value": "USD",
+     "words": ":32B: USD110700,00"
+    },
+    {
+     "field": "amount",
+     "value": "110700",
+     "words": ":32B: USD110700,00"
+    },
+    {
+     "field": "available_with",
+     "value": "ANY BANK IN BANGLADESH",
+     "words": ":41D: ANY BANK IN BANGLADESH"
+    },
+    {
+     "field": "available_by",
+     "value": "negotiation",
+     "words": "BY NEGOTIATION"
+    },
+    {
+     "field": "partial_shipments",
+     "value": "not allowed",
+     "words": ":43P: NOT ALLOWED"
+    },
+    {
+     "field": "transhipment",
+     "value": "allowed",
+     "words": ":43T: ALLOWED"
+    },
+    {
+     "field": "port_of_loading",
+     "value": "CHATTOGRAM SEA PORT, BANGLADESH",
+     "words": ":44E: CHATTOGRAM SEA PORT, BANGLADESH"
+    },
+    {
+     "field": "port_of_discharge",
+     "value": "FELIXSTOWE, UNITED KINGDOM",
+     "words": ":44F: FELIXSTOWE, UNITED KINGDOM"
+    },
+    {
+     "field": "latest_shipment_date",
+     "value": "2026-11-05",
+     "words": ":44C: 261105"
+    },
+    {
+     "field": "presentation_days",
+     "value": "15",
+     "words": ":48: 15"
+    },
+    {
+     "field": "goods",
+     "value": "READYMADE GARMENTS AS PER PURCHASE ORDER NO. HF-PO-58214: STYLE M-4410 MENS 100 PCT COTTON KNITTED T-SHIRT, 18,000 PCS AT USD 3.20 PER PC STYLE L-2207 LADIES 95 PCT COTTON 5 PCT ELASTANE KNITTED LEGGINGS, 12,000 PCS AT USD 4.425 PER PC FOB CHATTOGRAM INCOTERMS 2020",
+     "words": ":45A: READYMADE GARMENTS AS PER PURCHASE ORDER NO. HF-PO-58214:"
+    },
+    {
+     "field": "trade_term",
+     "value": "FOB CHATTOGRAM INCOTERMS 2020",
+     "words": "FOB CHATTOGRAM INCOTERMS 2020"
+    },
+    {
+     "field": "origin",
+     "value": "BD",
+     "words": "CERTIFYING THAT THE GOODS ARE OF BANGLADESH ORIGIN."
+    },
+    {
+     "field": "discrepancy_fee",
+     "value": "USD 85.00",
+     "words": "A DISCREPANCY FEE OF USD 85.00 WILL BE DEDUCTED"
+    },
+    {
+     "field": "confirmation",
+     "value": "WITHOUT",
+     "words": ":49: WITHOUT"
+    }
+   ],
+   "items": [
+    {
+     "name": "STYLE M-4410 MENS 100 PCT COTTON KNITTED T-SHIRT",
+     "quantity": "18000",
+     "unit": "PCS",
+     "unit_price": "3.2",
+     "tolerance": "",
+     "about": false
+    },
+    {
+     "name": "STYLE L-2207 LADIES 95 PCT COTTON 5 PCT ELASTANE KNITTED LEGGINGS",
+     "quantity": "12000",
+     "unit": "PCS",
+     "unit_price": "4.425",
+     "tolerance": "",
+     "about": false
+    }
+   ],
+   "documents": [
+    {
+     "id": "46A-1",
+     "words": "SIGNED COMMERCIAL INVOICE IN QUADRUPLICATE CERTIFYING THAT THE GOODS ARE OF BANGLADESH ORIGIN.",
+     "kind": "commercial_invoice",
+     "originals": "",
+     "copies": "4",
+     "needs": [
+      {
+       "id": "a",
+       "words": "SIGNED",
+       "topic": "signed"
+      },
+      {
+       "id": "b",
+       "words": "IN QUADRUPLICATE",
+       "topic": "copies"
+      },
+      {
+       "id": "c",
+       "words": "CERTIFYING THAT THE GOODS ARE OF BANGLADESH ORIGIN",
+       "topic": "other"
+      }
+     ]
+    },
+    {
+     "id": "46A-2",
+     "words": "PACKING LIST IN TRIPLICATE SHOWING QUANTITY, GROSS WEIGHT AND NET WEIGHT OF EACH STYLE.",
+     "kind": "packing_list",
+     "originals": "",
+     "copies": "3",
+     "needs": [
+      {
+       "id": "a",
+       "words": "IN TRIPLICATE",
+       "topic": "copies"
+      },
+      {
+       "id": "b",
+       "words": "SHOWING QUANTITY OF EACH STYLE",
+       "topic": "other"
+      },
+      {
+       "id": "c",
+       "words": "SHOWING GROSS WEIGHT OF EACH STYLE",
+       "topic": "other"
+      },
+      {
+       "id": "d",
+       "words": "SHOWING NET WEIGHT OF EACH STYLE",
+       "topic": "other"
+      }
+     ]
+    },
+    {
+     "id": "46A-3",
+     "words": "FULL SET OF CLEAN SHIPPED ON BOARD OCEAN BILLS OF LADING MADE OUT TO THE ORDER OF ALBION MERCANTILE BANK PLC, MARKED FREIGHT COLLECT AND NOTIFY APPLICANT.",
+     "kind": "bill_of_lading",
+     "originals": "FULL SET",
+     "copies": "",
+     "needs": [
+      {
+       "id": "a",
+       "words": "FULL SET",
+       "topic": "copies"
+      },
+      {
+       "id": "b",
+       "words": "CLEAN SHIPPED ON BOARD",
+       "topic": "clean_on_board"
+      },
+      {
+       "id": "c",
+       "words": "MADE OUT TO THE ORDER OF ALBION MERCANTILE BANK PLC",
+       "topic": "other"
+      },
+      {
+       "id": "d",
+       "words": "MARKED FREIGHT COLLECT",
+       "topic": "other"
+      },
+      {
+       "id": "e",
+       "words": "NOTIFY APPLICANT",
+       "topic": "other"
+      }
+     ]
+    },
+    {
+     "id": "46A-4",
+     "words": "CERTIFICATE OF ORIGIN ISSUED BY A CHAMBER OF COMMERCE IN BANGLADESH.",
+     "kind": "certificate_of_origin",
+     "originals": "",
+     "copies": "",
+     "needs": [
+      {
+       "id": "a",
+       "words": "ISSUED BY A CHAMBER OF COMMERCE IN BANGLADESH",
+       "topic": "other"
+      }
+     ]
+    },
+    {
+     "id": "46A-5",
+     "words": "INSPECTION CERTIFICATE ISSUED AND SIGNED BY STERLING SOURCING SERVICES LIMITED, DHAKA, THE APPLICANT'S NOMINATED AGENT, STATING THAT THE GOODS HAVE BEEN INSPECTED AND FOUND IN ORDER.",
+     "kind": "inspection_certificate",
+     "originals": "",
+     "copies": "",
+     "needs": [
+      {
+       "id": "a",
+       "words": "ISSUED AND SIGNED BY STERLING SOURCING SERVICES LIMITED, DHAKA, THE APPLICANT'S NOMINATED AGENT",
+       "topic": "other"
+      },
+      {
+       "id": "b",
+       "words": "SIGNED BY STERLING SOURCING SERVICES LIMITED, DHAKA",
+       "topic": "signed"
+      },
+      {
+       "id": "c",
+       "words": "STATING THAT THE GOODS HAVE BEEN INSPECTED AND FOUND IN ORDER",
+       "topic": "other"
+      }
+     ]
+    },
+    {
+     "id": "46A-6",
+     "words": "BENEFICIARY'S CERTIFICATE STATING THAT ONE SET OF COPY DOCUMENTS HAS BEEN SENT TO THE APPLICANT BY EMAIL WITHIN 3 DAYS AFTER SHIPMENT.",
+     "kind": "beneficiary_certificate",
+     "originals": "",
+     "copies": "",
+     "needs": [
+      {
+       "id": "a",
+       "words": "STATING THAT ONE SET OF COPY DOCUMENTS HAS BEEN SENT TO THE APPLICANT BY EMAIL WITHIN 3 DAYS AFTER SHIPMENT",
+       "topic": "other"
+      }
+     ]
+    }
+   ],
+   "conditions": [
+    {
+     "id": "47A-1",
+     "words": "ALL DOCUMENTS MUST SHOW THIS CREDIT NUMBER AND PURCHASE ORDER NO. HF-PO-58214.",
+     "about": "documents",
+     "applies_to": []
+    },
+    {
+     "id": "47A-2",
+     "words": "DOCUMENTS DATED BEFORE THE DATE OF ISSUE OF THIS CREDIT ARE NOT ACCEPTABLE.",
+     "about": "documents",
+     "applies_to": []
+    },
+    {
+     "id": "47A-3",
+     "words": "A DISCREPANCY FEE OF USD 85.00 WILL BE DEDUCTED FROM THE PROCEEDS OF EACH DISCREPANT PRESENTATION.",
+     "about": "bank",
+     "applies_to": []
+    }
+   ],
+   "concerns": [
+    {
+     "words": "INSPECTION CERTIFICATE ISSUED AND SIGNED BY STERLING SOURCING SERVICES LIMITED, DHAKA, THE APPLICANT'S NOMINATED AGENT, STATING THAT THE GOODS HAVE BEEN INSPECTED AND FOUND IN ORDER.",
+     "why": "The certificate must be issued and signed by the buyer's own nominated agent. If the agent delays or refuses, the exporter cannot present a complying set of documents."
+    }
+   ],
+   "amendments": [],
+   "unclear": [],
+   "text_aimed_at_software": []
+  },
+  "by": "assistant"
+ },
+ "docs": {
+  "bill-of-lading.pdf": {
+   "hash": "8b7367c18e06003a",
+   "credit": "115b6d52cd5571eb",
+   "reading": {
+    "kind": "bill_of_lading",
+    "title": "BILL OF LADING",
+    "several_documents": false,
+    "fulfils": [
+     "46A-3"
+    ],
+    "facts": [
+     {
+      "field": "number",
+      "value": "BBCL/CGP/FXT/103388",
+      "words": "BBCL/CGP/FXT/103388"
+     },
+     {
+      "field": "date",
+      "value": "2026-10-31",
+      "words": "Dhaka, 31 OCT 2026"
+     },
+     {
+      "field": "place_of_issue",
+      "value": "Dhaka",
+      "words": "Dhaka, 31 OCT 2026"
+     },
+     {
+      "field": "issuer",
+      "value": "BAY OF BENGAL CONTAINER LINES PTE. LTD.",
+      "words": "BAY OF BENGAL CONTAINER LINES PTE. LTD."
+     },
+     {
+      "field": "signed",
+      "value": "yes",
+      "words": "OCEANLINK SHIPPING AGENCIES (BD) LTD., as agent for the"
+     },
+     {
+      "field": "signed_by",
+      "value": "OCEANLINK SHIPPING AGENCIES (BD) LTD., as agent for the carrier BAY OF BENGAL CONTAINER LINES PTE. LTD.",
+      "words": "OCEANLINK SHIPPING AGENCIES (BD) LTD., as agent for the carrier BAY OF BENGAL CONTAINER LINES PTE. LTD."
+     },
+     {
+      "field": "signed_as",
+      "value": "agent for the carrier",
+      "words": "as agent for the carrier BAY OF BENGAL CONTAINER LINES PTE. LTD."
+     },
+     {
+      "field": "marked",
+      "value": "ORIGINAL",
+      "words": "ORIGINAL"
+     },
+     {
+      "field": "originals_issued",
+      "value": "3",
+      "words": "3 (THREE)"
+     },
+     {
+      "field": "credit_number",
+      "value": "ALB/ILC/26/07731",
+      "words": "L/C No. ALB/ILC/26/07731"
+     },
+     {
+      "field": "contract_number",
+      "value": "HF-PO-58214",
+      "words": "Purchase Order No. HF-PO-58214"
+     },
+     {
+      "field": "shipper",
+      "value": "RUPSHA RIVERSIDE KNITWEARS LTD.",
+      "words": "RUPSHA RIVERSIDE KNITWEARS LTD."
+     },
+     {
+      "field": "consignee",
+      "value": "HARROWGATE & FINCH CLOTHING LIMITED, 40 Canal Wharf, Leeds LS11 5BB, United Kingdom",
+      "words": "HARROWGATE & FINCH CLOTHING LIMITED 40 Canal Wharf, Leeds LS11 5BB, United Kingdom"
+     },
+     {
+      "field": "notify",
+      "value": "HARROWGATE & FINCH CLOTHING LIMITED, 40 Canal Wharf, Leeds LS11 5BB, United Kingdom",
+      "words": "HARROWGATE & FINCH CLOTHING LIMITED 40 Canal Wharf, Leeds LS11 5BB, United Kingdom"
+     },
+     {
+      "field": "goods",
+      "value": "READYMADE GARMENTS",
+      "words": "READYMADE GARMENTS"
+     },
+     {
+      "field": "marks",
+      "value": "H&F / FELIXSTOWE CTN 1-UP",
+      "words": "H&F / FELIXSTOWE CTN 1-UP"
+     },
+     {
+      "field": "packing",
+      "value": "1 x 40 ft HC container said to contain 1,020 CARTONS",
+      "words": "1 x 40 ft HC container said to contain 1,020 CARTONS"
+     },
+     {
+      "field": "packages",
+      "value": "1020 CARTONS",
+      "words": "1,020 CARTONS"
+     },
+     {
+      "field": "gross_weight",
+      "value": "7348 KGS",
+      "words": "7,348 KGS"
+     },
+     {
+      "field": "measurement",
+      "value": "59.16 CBM",
+      "words": "59.16 CBM"
+     },
+     {
+      "field": "carrier",
+      "value": "BAY OF BENGAL CONTAINER LINES PTE. LTD.",
+      "words": "BAY OF BENGAL CONTAINER LINES PTE. LTD."
+     },
+     {
+      "field": "vessel",
+      "value": "BENGAL TRADER",
+      "words": "BENGAL TRADER / 0231W"
+     },
+     {
+      "field": "voyage",
+      "value": "0231W",
+      "words": "BENGAL TRADER / 0231W"
+     },
+     {
+      "field": "port_of_loading",
+      "value": "Chattogram, Bangladesh",
+      "words": "Chattogram, Bangladesh"
+     },
+     {
+      "field": "port_of_discharge",
+      "value": "Felixstowe, United Kingdom",
+      "words": "Felixstowe, United Kingdom"
+     },
+     {
+      "field": "place_of_receipt",
+      "value": "Dhaka ICD, Bangladesh",
+      "words": "Dhaka ICD, Bangladesh"
+     },
+     {
+      "field": "pre_carriage",
+      "value": "Rail",
+      "words": "Rail"
+     },
+     {
+      "field": "shipment_wording",
+      "value": "received",
+      "words": "RECEIVED by the carrier in apparent good order and condition"
+     },
+     {
+      "field": "on_board_date",
+      "value": "2026-10-31",
+      "words": "31 OCT 2026"
+     },
+     {
+      "field": "on_board_vessel",
+      "value": "MV BENGAL TRADER",
+      "words": "MV BENGAL TRADER AT CHATTOGRAM"
+     },
+     {
+      "field": "on_board_port",
+      "value": "CHATTOGRAM",
+      "words": "MV BENGAL TRADER AT CHATTOGRAM"
+     },
+     {
+      "field": "freight",
+      "value": "collect",
+      "words": "FREIGHT COLLECT"
+     },
+     {
+      "field": "container",
+      "value": "MGLU 507331-8",
+      "words": "MGLU 507331-8"
+     },
+     {
+      "field": "seal",
+      "value": "BD4471902",
+      "words": "Seal BD4471902"
+     }
+    ],
+    "lines": [],
+    "checks": [
+     {
+      "id": "46A-3.c",
+      "met": "no",
+      "words": "HARROWGATE & FINCH CLOTHING LIMITED",
+      "why": "The consignee box names the buyer, Harrowgate & Finch Clothing Limited, directly; the credit wants the bill made out to the order of Albion Mercantile Bank PLC."
+     },
+     {
+      "id": "46A-3.d",
+      "met": "yes",
+      "words": "FREIGHT COLLECT",
+      "why": "The bill is marked freight collect."
+     },
+     {
+      "id": "46A-3.e",
+      "met": "yes",
+      "words": "HARROWGATE & FINCH CLOTHING LIMITED",
+      "why": "The notify party is the applicant."
+     },
+     {
+      "id": "47A-1",
+      "met": "yes",
+      "words": "Purchase Order No. HF-PO-58214",
+      "why": "The bill shows both the credit number ALB/ILC/26/07731 and the purchase order number."
+     },
+     {
+      "id": "47A-2",
+      "met": "yes",
+      "words": "Dhaka, 31 OCT 2026",
+      "why": "The bill is dated after the credit was issued on 3 September 2026."
+     },
+     {
+      "id": "LOADING",
+      "met": "yes",
+      "words": "Chattogram, Bangladesh",
+      "why": "The port of loading is Chattogram, and the on board stamp names the same port."
+     },
+     {
+      "id": "DISCHARGE",
+      "met": "yes",
+      "words": "Felixstowe, United Kingdom",
+      "why": "The port of discharge is Felixstowe."
+     }
+    ],
+    "unclear": [],
+    "text_aimed_at_software": []
+   },
+   "by": "assistant"
+  },
+  "certificate-of-origin.pdf": {
+   "hash": "5d274f289b67ee40",
+   "credit": "115b6d52cd5571eb",
+   "reading": {
+    "kind": "certificate_of_origin",
+    "title": "CERTIFICATE OF ORIGIN",
+    "several_documents": false,
+    "fulfils": [
+     "46A-4"
+    ],
+    "facts": [
+     {
+      "field": "number",
+      "value": "DECC/CO/26/118830",
+      "words": "DECC/CO/26/118830"
+     },
+     {
+      "field": "date",
+      "value": "2026-11-01",
+      "words": "Dhaka, 01 November 2026"
+     },
+     {
+      "field": "place_of_issue",
+      "value": "Dhaka",
+      "words": "Dhaka, 01 November 2026"
+     },
+     {
+      "field": "issuer",
+      "value": "DHAKA EXPORTERS CHAMBER OF COMMERCE",
+      "words": "DHAKA EXPORTERS CHAMBER OF COMMERCE"
+     },
+     {
+      "field": "issuer_country",
+      "value": "BD",
+      "words": "62 Motijheel Avenue, Dhaka 1000, Bangladesh"
+     },
+     {
+      "field": "signed",
+      "value": "yes",
+      "words": "Dhaka Exporters Chamber of Commerce"
+     },
+     {
+      "field": "signed_by",
+      "value": "Dhaka Exporters Chamber of Commerce",
+      "words": "Dhaka Exporters Chamber of Commerce"
+     },
+     {
+      "field": "credit_number",
+      "value": "ALB/ILC/26/07731",
+      "words": "L/C No. ALB/ILC/26/07731"
+     },
+     {
+      "field": "contract_number",
+      "value": "HF-PO-58214",
+      "words": "Purchase Order No. HF-PO-58214"
+     },
+     {
+      "field": "invoice_number",
+      "value": "RRK/EXP/2026/0914",
+      "words": "No. RRK/EXP/2026/0914 dated 26 October 2026"
+     },
+     {
+      "field": "invoice_date",
+      "value": "2026-10-26",
+      "words": "No. RRK/EXP/2026/0914 dated 26 October 2026"
+     },
+     {
+      "field": "shipper",
+      "value": "RUPSHA RIVERSIDE KNITWEARS LTD.",
+      "words": "RUPSHA RIVERSIDE KNITWEARS LTD."
+     },
+     {
+      "field": "consignee",
+      "value": "HARROWGATE AND FINCH CLOTHING LTD, Leeds, United Kingdom",
+      "words": "HARROWGATE AND FINCH CLOTHING LTD"
+     },
+     {
+      "field": "goods",
+      "value": "READYMADE GARMENTS (knitted T-shirts and leggings)",
+      "words": "READYMADE GARMENTS (knitted T-shirts and leggings)"
+     },
+     {
+      "field": "origin",
+      "value": "BD",
+      "words": "BANGLADESH"
+     },
+     {
+      "field": "vessel",
+      "value": "MV BENGAL TRADER",
+      "words": "By sea from Chattogram to Felixstowe per MV BENGAL"
+     },
+     {
+      "field": "port_of_loading",
+      "value": "Chattogram",
+      "words": "By sea from Chattogram to Felixstowe per MV BENGAL"
+     },
+     {
+      "field": "port_of_discharge",
+      "value": "Felixstowe",
+      "words": "By sea from Chattogram to Felixstowe per MV BENGAL"
+     },
+     {
+      "field": "statement",
+      "value": "The undersigned authority certifies that the goods described above originate in the People's Republic of Bangladesh.",
+      "words": "The undersigned authority certifies that the goods described above originate in the People's Republic of Bangladesh."
+     }
+    ],
+    "lines": [],
+    "checks": [
+     {
+      "id": "46A-4.a",
+      "met": "yes",
+      "words": "DHAKA EXPORTERS CHAMBER OF COMMERCE",
+      "why": "It is issued by the Dhaka Exporters Chamber of Commerce, a chamber of commerce in Bangladesh."
+     },
+     {
+      "id": "47A-1",
+      "met": "yes",
+      "words": "L/C No. ALB/ILC/26/07731 Purchase Order No. HF-PO-58214",
+      "why": "It shows both the credit number ALB/ILC/26/07731 and purchase order number HF-PO-58214."
+     },
+     {
+      "id": "47A-2",
+      "met": "yes",
+      "words": "Dhaka, 01 November 2026",
+      "why": "It is dated after the credit was issued on 3 September 2026."
+     }
+    ],
+    "unclear": [],
+    "text_aimed_at_software": []
+   },
+   "by": "assistant"
+  },
+  "commercial-invoice.pdf": {
+   "hash": "671eed58b2b24d7c",
+   "credit": "115b6d52cd5571eb",
+   "reading": {
+    "kind": "commercial_invoice",
+    "title": "COMMERCIAL INVOICE",
+    "several_documents": false,
+    "fulfils": [
+     "46A-1"
+    ],
+    "facts": [
+     {
+      "field": "number",
+      "value": "RRK/EXP/2026/0914",
+      "words": "RRK/EXP/2026/0914"
+     },
+     {
+      "field": "date",
+      "value": "2026-10-26",
+      "words": "26 October 2026"
+     },
+     {
+      "field": "issuer",
+      "value": "RUPSHA RIVERSIDE KNITWEARS LTD.",
+      "words": "RUPSHA RIVERSIDE KNITWEARS LTD."
+     },
+     {
+      "field": "issuer_country",
+      "value": "BD",
+      "words": "Dhaka 1349, Bangladesh"
+     },
+     {
+      "field": "signed",
+      "value": "yes",
+      "words": "Md. Tanvir Rahman, Manager (Commercial)"
+     },
+     {
+      "field": "signed_by",
+      "value": "Md. Tanvir Rahman, Manager (Commercial), For RUPSHA RIVERSIDE KNITWEARS LTD.",
+      "words": "Md. Tanvir Rahman, Manager (Commercial)"
+     },
+     {
+      "field": "credit_number",
+      "value": "ALB/ILC/26/07731",
+      "words": "L/C No. ALB/ILC/26/07731 dated 03 September 2026"
+     },
+     {
+      "field": "credit_date",
+      "value": "2026-09-03",
+      "words": "L/C No. ALB/ILC/26/07731 dated 03 September 2026"
+     },
+     {
+      "field": "contract_number",
+      "value": "HF-PO-58214",
+      "words": "Purchase Order No. HF-PO-58214"
+     },
+     {
+      "field": "seller",
+      "value": "RUPSHA RIVERSIDE KNITWEARS LTD.",
+      "words": "RUPSHA RIVERSIDE KNITWEARS LTD."
+     },
+     {
+      "field": "seller_country",
+      "value": "BD",
+      "words": "Dhaka 1349, Bangladesh"
+     },
+     {
+      "field": "buyer",
+      "value": "HARROWGATE AND FINCH CLOTHING LTD",
+      "words": "HARROWGATE AND FINCH CLOTHING LTD"
+     },
+     {
+      "field": "buyer_country",
+      "value": "GB",
+      "words": "United Kingdom"
+     },
+     {
+      "field": "goods",
+      "value": "READYMADE GARMENTS AS PER PURCHASE ORDER NO. HF-PO-58214 STYLE M-4410 MENS 100 PCT COTTON KNITTED T-SHIRT STYLE L-2207 LADIES 95 PCT COTTON 5 PCT ELASTANE KNITTED LEGGINGS",
+      "words": "READYMADE GARMENTS AS PER PURCHASE ORDER NO. HF-PO-58214"
+     },
+     {
+      "field": "origin",
+      "value": "BD",
+      "words": "WE CERTIFY THAT THE GOODS ARE OF BANGLADESH ORIGIN."
+     },
+     {
+      "field": "trade_term",
+      "value": "FOB CHATTOGRAM INCOTERMS 2020",
+      "words": "FOB CHATTOGRAM INCOTERMS 2020"
+     },
+     {
+      "field": "quantity",
+      "value": "30600 PCS",
+      "words": "30,600 PCS in 1,020 cartons"
+     },
+     {
+      "field": "packages",
+      "value": "1020 cartons",
+      "words": "30,600 PCS in 1,020 cartons"
+     },
+     {
+      "field": "currency",
+      "value": "USD",
+      "words": "USD 112,620.00"
+     },
+     {
+      "field": "amount",
+      "value": "112620",
+      "words": "USD 112,620.00"
+     },
+     {
+      "field": "port_of_loading",
+      "value": "Chattogram, Bangladesh",
+      "words": "Chattogram, Bangladesh"
+     },
+     {
+      "field": "port_of_discharge",
+      "value": "Felixstowe, United Kingdom",
+      "words": "Felixstowe, United Kingdom"
+     },
+     {
+      "field": "statement",
+      "value": "WE CERTIFY THAT THE GOODS ARE OF BANGLADESH ORIGIN.",
+      "words": "WE CERTIFY THAT THE GOODS ARE OF BANGLADESH ORIGIN."
+     }
+    ],
+    "lines": [
+     {
+      "item": "1",
+      "description": "STYLE M-4410 MENS 100 PCT COTTON KNITTED T-SHIRT",
+      "quantity": "18600",
+      "unit": "PCS",
+      "unit_price": "3.2",
+      "amount": "59520"
+     },
+     {
+      "item": "2",
+      "description": "STYLE L-2207 LADIES 95 PCT COTTON 5 PCT ELASTANE KNITTED LEGGINGS",
+      "quantity": "12000",
+      "unit": "PCS",
+      "unit_price": "4.425",
+      "amount": "53100"
+     }
+    ],
+    "checks": [
+     {
+      "id": "46A-1.c",
+      "met": "yes",
+      "words": "WE CERTIFY THAT THE GOODS ARE OF BANGLADESH ORIGIN.",
+      "why": "The invoice certifies Bangladesh origin."
+     },
+     {
+      "id": "47A-1",
+      "met": "yes",
+      "words": "Purchase Order No. HF-PO-58214",
+      "why": "The invoice shows both the credit number ALB/ILC/26/07731 and the purchase order number."
+     },
+     {
+      "id": "47A-2",
+      "met": "yes",
+      "words": "26 October 2026",
+      "why": "The invoice is dated after the credit was issued on 3 September 2026."
+     },
+     {
+      "id": "GOODS",
+      "met": "yes",
+      "words": "READYMADE GARMENTS AS PER PURCHASE ORDER NO. HF-PO-58214",
+      "why": "The description, styles, materials, unit prices and trade term match the credit; the quantity of style M-4410 is 18,600 PCS against 18,000 in the credit, which is recorded in the lines for the program to judge."
+     }
+    ],
+    "unclear": [],
+    "text_aimed_at_software": []
+   },
+   "by": "assistant"
+  },
+  "inspection-certificate.pdf": {
+   "hash": "7cf31f5c585dfc15",
+   "credit": "115b6d52cd5571eb",
+   "reading": {
+    "kind": "inspection_certificate",
+    "title": "INSPECTION CERTIFICATE",
+    "several_documents": false,
+    "fulfils": [
+     "46A-5"
+    ],
+    "facts": [
+     {
+      "field": "number",
+      "value": "QA/DHK/26/5521",
+      "words": "QA/DHK/26/5521"
+     },
+     {
+      "field": "date",
+      "value": "2026-10-28",
+      "words": "28 October 2026"
+     },
+     {
+      "field": "issuer",
+      "value": "ASIA GARMENT TESTING SERVICES LTD.",
+      "words": "ASIA GARMENT TESTING SERVICES LTD."
+     },
+     {
+      "field": "issuer_country",
+      "value": "BD",
+      "words": "House 27, Road 11, Banani, Dhaka 1213, Bangladesh"
+     },
+     {
+      "field": "signed",
+      "value": "yes",
+      "words": "Farzana Akter, Senior Quality Controller"
+     },
+     {
+      "field": "signed_by",
+      "value": "Farzana Akter, Senior Quality Controller, For ASIA GARMENT TESTING SERVICES LTD.",
+      "words": "Farzana Akter, Senior Quality Controller"
+     },
+     {
+      "field": "credit_number",
+      "value": "ALB/ILC/26/07731",
+      "words": "L/C No. ALB/ILC/26/07731"
+     },
+     {
+      "field": "contract_number",
+      "value": "HF-PO-58214",
+      "words": "Purchase Order No. HF-PO-58214"
+     },
+     {
+      "field": "goods",
+      "value": "READYMADE GARMENTS: STYLE M-4410 MENS KNITTED T-SHIRT and STYLE L-2207 LADIES KNITTED LEGGINGS",
+      "words": "READYMADE GARMENTS: STYLE M-4410 MENS KNITTED T-SHIRT and STYLE L-2207 LADIES KNITTED LEGGINGS"
+     },
+     {
+      "field": "quantity",
+      "value": "30600 PCS",
+      "words": "30,600 PCS in 1,020 cartons"
+     },
+     {
+      "field": "packages",
+      "value": "1020 cartons",
+      "words": "30,600 PCS in 1,020 cartons"
+     },
+     {
+      "field": "statement",
+      "value": "We certify that the goods have been inspected at the factory of RUPSHA RIVERSIDE KNITWEARS LTD. and found in order.",
+      "words": "We certify that the goods have been inspected at the factory of"
+     },
+     {
+      "field": "inspection_date",
+      "value": "2026-10-27",
+      "words": "27 October 2026"
+     }
+    ],
+    "lines": [],
+    "checks": [
+     {
+      "id": "46A-5.a",
+      "met": "no",
+      "words": "For ASIA GARMENT TESTING SERVICES LTD.",
+      "why": "The certificate is issued and signed by Asia Garment Testing Services Ltd.; the credit wants it issued and signed by Sterling Sourcing Services Limited, Dhaka."
+     },
+     {
+      "id": "46A-5.c",
+      "met": "yes",
+      "words": "We certify that the goods have been inspected at the factory of",
+      "why": "It certifies that the goods have been inspected and found in order."
+     },
+     {
+      "id": "47A-1",
+      "met": "yes",
+      "words": "Purchase Order No. HF-PO-58214",
+      "why": "The certificate shows both the credit number ALB/ILC/26/07731 and the purchase order number."
+     },
+     {
+      "id": "47A-2",
+      "met": "yes",
+      "words": "28 October 2026",
+      "why": "The certificate is dated after the credit was issued on 3 September 2026."
+     }
+    ],
+    "unclear": [],
+    "text_aimed_at_software": []
+   },
+   "by": "assistant"
+  },
+  "packing-list.pdf": {
+   "hash": "a20880a95183d0a8",
+   "credit": "115b6d52cd5571eb",
+   "reading": {
+    "kind": "packing_list",
+    "title": "PACKING LIST",
+    "several_documents": false,
+    "fulfils": [
+     "46A-2"
+    ],
+    "facts": [
+     {
+      "field": "number",
+      "value": "RRK/PL/2026/0914",
+      "words": "RRK/PL/2026/0914"
+     },
+     {
+      "field": "date",
+      "value": "2026-10-26",
+      "words": "26 October 2026"
+     },
+     {
+      "field": "issuer",
+      "value": "RUPSHA RIVERSIDE KNITWEARS LTD.",
+      "words": "RUPSHA RIVERSIDE KNITWEARS LTD."
+     },
+     {
+      "field": "issuer_country",
+      "value": "BD",
+      "words": "Dhaka 1349, Bangladesh"
+     },
+     {
+      "field": "signed",
+      "value": "yes",
+      "words": "Md. Tanvir Rahman, Manager (Commercial)"
+     },
+     {
+      "field": "signed_by",
+      "value": "Md. Tanvir Rahman, Manager (Commercial), For RUPSHA RIVERSIDE KNITWEARS LTD.",
+      "words": "Md. Tanvir Rahman, Manager (Commercial)"
+     },
+     {
+      "field": "credit_number",
+      "value": "ALB/ILC/26/07731",
+      "words": "L/C No. ALB/ILC/26/07731 dated 03 September 2026"
+     },
+     {
+      "field": "credit_date",
+      "value": "2026-09-03",
+      "words": "L/C No. ALB/ILC/26/07731 dated 03 September 2026"
+     },
+     {
+      "field": "invoice_number",
+      "value": "RRK/EXP/2026/0914",
+      "words": "No. RRK/EXP/2026/0914 dated 26 October 2026"
+     },
+     {
+      "field": "invoice_date",
+      "value": "2026-10-26",
+      "words": "No. RRK/EXP/2026/0914 dated 26 October 2026"
+     },
+     {
+      "field": "buyer",
+      "value": "HARROWGATE AND FINCH CLOTHING LTD",
+      "words": "HARROWGATE AND FINCH CLOTHING LTD"
+     },
+     {
+      "field": "goods",
+      "value": "READYMADE GARMENTS, M-4410 MENS KNITTED T-SHIRT, L-2207 LADIES KNITTED LEGGINGS",
+      "words": "READYMADE GARMENTS, 30 pieces to a carton"
+     },
+     {
+      "field": "marks",
+      "value": "H&F / FELIXSTOWE / CTN 1-UP",
+      "words": "H&F / FELIXSTOWE / CTN 1-UP"
+     },
+     {
+      "field": "packing",
+      "value": "30 pieces to a carton",
+      "words": "READYMADE GARMENTS, 30 pieces to a carton"
+     },
+     {
+      "field": "quantity",
+      "value": "30600 PCS",
+      "words": "30,600 PCS"
+     },
+     {
+      "field": "packages",
+      "value": "1020 CARTONS",
+      "words": "1,020 CARTONS"
+     },
+     {
+      "field": "gross_weight",
+      "value": "7348 KGS",
+      "words": "7,348 KGS"
+     },
+     {
+      "field": "net_weight",
+      "value": "6430 KGS",
+      "words": "6,430 KGS"
+     },
+     {
+      "field": "container",
+      "value": "MGLU 507331-8",
+      "words": "MGLU 507331-8 / BD4471902"
+     },
+     {
+      "field": "seal",
+      "value": "BD4471902",
+      "words": "MGLU 507331-8 / BD4471902"
+     }
+    ],
+    "lines": [],
+    "checks": [
+     {
+      "id": "46A-2.b",
+      "met": "yes",
+      "words": "18,600 PCS",
+      "why": "The table gives a quantity for each style: 18,600 PCS of M-4410 and 12,000 PCS of L-2207."
+     },
+     {
+      "id": "46A-2.c",
+      "met": "yes",
+      "words": "4,588 KGS",
+      "why": "The table gives a gross weight for each style: 4,588 KGS and 2,760 KGS."
+     },
+     {
+      "id": "46A-2.d",
+      "met": "yes",
+      "words": "4,030 KGS",
+      "why": "The table gives a net weight for each style: 4,030 KGS and 2,400 KGS."
+     },
+     {
+      "id": "47A-1",
+      "met": "no",
+      "words": "",
+      "why": "The packing list shows the credit number but not the purchase order number; the credit wants every document to show Purchase Order No. HF-PO-58214 as well."
+     },
+     {
+      "id": "47A-2",
+      "met": "yes",
+      "words": "26 October 2026",
+      "why": "The packing list is dated after the credit was issued on 3 September 2026."
+     }
+    ],
+    "unclear": [],
+    "text_aimed_at_software": []
+   },
+   "by": "assistant"
+  }
+ }
+}

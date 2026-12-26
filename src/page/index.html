@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Document check</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <div>
+    <h1 id="title">Document check</h1>
+    <p id="parties"></p>
+  </div>
+  <div id="standing"><strong id="line"></strong><span id="deadline"></span>
+    <label>Presenting on <input type="date" id="present"> <button id="today" type="button">Use today</button></label>
+  </div>
+</header>
+<p id="error" hidden></p>
+<main>
+  <section id="left">
+    <nav id="filters"></nav>
+    <div id="findings"></div>
+    <h2>The documents the credit asks for</h2>
+    <ul id="wanted"></ul>
+    <h2 id="checklist-title">Before you go to the bank</h2>
+    <ul id="checklist"></ul>
+    <h2>Correction requests</h2>
+    <p id="letters-note"></p>
+    <div id="letters"></div>
+    <button id="save" type="button">Save report and drafts to the folder</button> <span id="saved"></span>
+    <p class="small">Nothing is sent from here. Copy a draft into your own email when you are ready.</p>
+  </section>
+  <section id="right">
+    <div id="files"></div>
+    <iframe id="viewer" title="Document"></iframe>
+    <img id="picture" alt="" hidden>
+  </section>
+</main>
+<script src="/app.js"></script>
+</body>
+</html>

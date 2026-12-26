@@ -1,0 +1,8 @@
+node_modules/
+# Your own shipments live here. They hold real trade documents and must never be committed.
+my-shipments/
+demo-shipment/
+.env
+live-test/
+*.log
+.DS_Store

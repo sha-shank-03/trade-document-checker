@@ -1,0 +1,1386 @@
+{
+ "present": "2026-12-22",
+ "credit": {
+  "hash": "cda147f7c5247a59",
+  "id": "eba7e2641489e839",
+  "reading": {
+   "facts": [
+    {
+     "field": "number",
+     "value": "BMG-CDI-26-001942",
+     "words": ":20: BMG-CDI-26-001942"
+    },
+    {
+     "field": "issue_date",
+     "value": "2026-08-14",
+     "words": ":31C: 260814"
+    },
+    {
+     "field": "rules",
+     "value": "UCP LATEST VERSION",
+     "words": ":40E: UCP LATEST VERSION"
+    },
+    {
+     "field": "expiry_date",
+     "value": "2027-01-08",
+     "words": ":31D: 270108 TURKEY"
+    },
+    {
+     "field": "expiry_place",
+     "value": "TURKEY",
+     "words": ":31D: 270108 TURKEY"
+    },
+    {
+     "field": "expiry_country",
+     "value": "TR",
+     "words": ":31D: 270108 TURKEY"
+    },
+    {
+     "field": "applicant",
+     "value": "EMBOTELLADORA DEL GOLFO S.A. DE C.V.",
+     "words": ":50: EMBOTELLADORA DEL GOLFO S.A. DE C.V."
+    },
+    {
+     "field": "applicant_country",
+     "value": "MX",
+     "words": "91700 VERACRUZ, VER., MEXICO"
+    },
+    {
+     "field": "beneficiary",
+     "value": "EGE DOLUM MAKINA SANAYI A.S.",
+     "words": ":59: EGE DOLUM MAKINA SANAYI A.S."
+    },
+    {
+     "field": "beneficiary_country",
+     "value": "TR",
+     "words": "35620 IZMIR, TURKEY"
+    },
+    {
+     "field": "issuing_bank",
+     "value": "BANCO MERCANTIL DEL GOLFO S.A.",
+     "words": "BANCO MERCANTIL DEL GOLFO S.A., VERACRUZ"
+    },
+    {
+     "field": "advising_bank",
+     "value": "AEGEAN TRADE BANK A.S.",
+     "words": "Receiver: AGTBTRI0XXX AEGEAN TRADE BANK A.S., IZMIR"
+    },
+    {
+     "field": "currency",
+     "value": "EUR",
+     "words": ":32B: EUR286400,00"
+    },
+    {
+     "field": "amount",
+     "value": "286400",
+     "words": ":32B: EUR286400,00"
+    },
+    {
+     "field": "available_with",
+     "value": "AEGEAN TRADE BANK A.S., IZMIR",
+     "words": ":41D: AEGEAN TRADE BANK A.S., IZMIR"
+    },
+    {
+     "field": "available_by",
+     "value": "acceptance",
+     "words": "BY ACCEPTANCE"
+    },
+    {
+     "field": "draft_tenor",
+     "value": "90 DAYS AFTER BILL OF LADING DATE",
+     "words": ":42C: 90 DAYS AFTER BILL OF LADING DATE"
+    },
+    {
+     "field": "drawee",
+     "value": "AEGEAN TRADE BANK A.S.",
+     "words": ":42D: AEGEAN TRADE BANK A.S., IZMIR"
+    },
+    {
+     "field": "partial_shipments",
+     "value": "not allowed",
+     "words": ":43P: NOT ALLOWED"
+    },
+    {
+     "field": "transhipment",
+     "value": "allowed",
+     "words": ":43T: ALLOWED"
+    },
+    {
+     "field": "port_of_loading",
+     "value": "ALIAGA PORT, TURKEY",
+     "words": ":44E: ALIAGA PORT, TURKEY"
+    },
+    {
+     "field": "port_of_discharge",
+     "value": "VERACRUZ, MEXICO",
+     "words": ":44F: VERACRUZ, MEXICO"
+    },
+    {
+     "field": "latest_shipment_date",
+     "value": "2026-12-18",
+     "words": ":44C: 261218"
+    },
+    {
+     "field": "presentation_days",
+     "value": "21",
+     "words": ":48: 21"
+    },
+    {
+     "field": "goods",
+     "value": "ONE (1) SET ROTARY FILLING AND CAPPING LINE MODEL RFC-24/8, CAPACITY 12,000 BOTTLES PER HOUR, WITH STANDARD ACCESSORIES AND SPARE PARTS KIT, AS PER PROFORMA INVOICE NO. EDM-PI-2026-0388. CIF VERACRUZ INCOTERMS 2020",
+     "words": "ONE (1) SET ROTARY FILLING AND CAPPING LINE MODEL RFC-24/8, CAPACITY 12,000 BOTTLES PER HOUR,"
+    },
+    {
+     "field": "trade_term",
+     "value": "CIF VERACRUZ INCOTERMS 2020",
+     "words": "CIF VERACRUZ INCOTERMS 2020"
+    },
+    {
+     "field": "origin",
+     "value": "TR",
+     "words": "STATING THAT THE GOODS ARE OF TURKISH ORIGIN"
+    },
+    {
+     "field": "insurance_percent",
+     "value": "110",
+     "words": "FOR 110 PERCENT OF INVOICE VALUE"
+    },
+    {
+     "field": "insurance_risk",
+     "value": "all_risks",
+     "words": "COVERING ALL RISKS, WAR AND STRIKES"
+    },
+    {
+     "field": "insurance_risk",
+     "value": "war",
+     "words": "COVERING ALL RISKS, WAR AND STRIKES"
+    },
+    {
+     "field": "insurance_risk",
+     "value": "strikes",
+     "words": "COVERING ALL RISKS, WAR AND STRIKES"
+    },
+    {
+     "field": "discrepancy_fee",
+     "value": "EUR 75.00",
+     "words": "A DISCREPANCY FEE OF EUR 75.00 IS PAYABLE"
+    },
+    {
+     "field": "confirmation",
+     "value": "MAY ADD",
+     "words": ":49: MAY ADD"
+    }
+   ],
+   "items": [
+    {
+     "name": "ROTARY FILLING AND CAPPING LINE MODEL RFC-24/8",
+     "quantity": "1",
+     "unit": "SET",
+     "unit_price": "",
+     "tolerance": "",
+     "about": false
+    }
+   ],
+   "documents": [
+    {
+     "id": "46A-1",
+     "words": "SIGNED COMMERCIAL INVOICE IN 3 ORIGINALS AND 2 COPIES.",
+     "kind": "commercial_invoice",
+     "originals": "3",
+     "copies": "2",
+     "needs": [
+      {
+       "id": "a",
+       "words": "SIGNED",
+       "topic": "signed"
+      },
+      {
+       "id": "b",
+       "words": "IN 3 ORIGINALS AND 2 COPIES",
+       "topic": "copies"
+      }
+     ]
+    },
+    {
+     "id": "46A-2",
+     "words": "PACKING LIST IN 3 ORIGINALS SHOWING GROSS WEIGHT, NET WEIGHT AND DIMENSIONS OF EACH PACKAGE.",
+     "kind": "packing_list",
+     "originals": "3",
+     "copies": "",
+     "needs": [
+      {
+       "id": "a",
+       "words": "IN 3 ORIGINALS",
+       "topic": "copies"
+      },
+      {
+       "id": "b",
+       "words": "SHOWING GROSS WEIGHT",
+       "topic": "other"
+      },
+      {
+       "id": "c",
+       "words": "NET WEIGHT",
+       "topic": "other"
+      },
+      {
+       "id": "d",
+       "words": "DIMENSIONS OF EACH PACKAGE",
+       "topic": "other"
+      }
+     ]
+    },
+    {
+     "id": "46A-3",
+     "words": "FULL SET OF CLEAN ON BOARD BILLS OF LADING MADE OUT TO ORDER AND BLANK ENDORSED, MARKED FREIGHT PREPAID, NOTIFY APPLICANT.",
+     "kind": "bill_of_lading",
+     "originals": "FULL SET",
+     "copies": "",
+     "needs": [
+      {
+       "id": "a",
+       "words": "FULL SET",
+       "topic": "copies"
+      },
+      {
+       "id": "b",
+       "words": "CLEAN ON BOARD",
+       "topic": "clean_on_board"
+      },
+      {
+       "id": "c",
+       "words": "MADE OUT TO ORDER",
+       "topic": "other"
+      },
+      {
+       "id": "d",
+       "words": "BLANK ENDORSED",
+       "topic": "endorsed"
+      },
+      {
+       "id": "e",
+       "words": "MARKED FREIGHT PREPAID",
+       "topic": "other"
+      },
+      {
+       "id": "f",
+       "words": "NOTIFY APPLICANT",
+       "topic": "other"
+      }
+     ]
+    },
+    {
+     "id": "46A-4",
+     "words": "INSURANCE POLICY OR CERTIFICATE ENDORSED IN BLANK FOR 110 PERCENT OF INVOICE VALUE, COVERING ALL RISKS, WAR AND STRIKES, FROM WAREHOUSE TO WAREHOUSE, CLAIMS PAYABLE IN MEXICO.",
+     "kind": "insurance",
+     "originals": "",
+     "copies": "",
+     "needs": [
+      {
+       "id": "a",
+       "words": "ENDORSED IN BLANK",
+       "topic": "endorsed"
+      },
+      {
+       "id": "b",
+       "words": "FOR 110 PERCENT OF INVOICE VALUE",
+       "topic": "insurance_amount"
+      },
+      {
+       "id": "c",
+       "words": "COVERING ALL RISKS, WAR AND STRIKES",
+       "topic": "insurance_risks"
+      },
+      {
+       "id": "d",
+       "words": "FROM WAREHOUSE TO WAREHOUSE",
+       "topic": "other"
+      },
+      {
+       "id": "e",
+       "words": "CLAIMS PAYABLE IN MEXICO",
+       "topic": "other"
+      }
+     ]
+    },
+    {
+     "id": "46A-5",
+     "words": "CERTIFICATE OF ORIGIN ISSUED BY A CHAMBER OF COMMERCE STATING THAT THE GOODS ARE OF TURKISH ORIGIN.",
+     "kind": "certificate_of_origin",
+     "originals": "",
+     "copies": "",
+     "needs": [
+      {
+       "id": "a",
+       "words": "ISSUED BY A CHAMBER OF COMMERCE",
+       "topic": "other"
+      },
+      {
+       "id": "b",
+       "words": "STATING THAT THE GOODS ARE OF TURKISH ORIGIN",
+       "topic": "other"
+      }
+     ]
+    },
+    {
+     "id": "46A-6",
+     "words": "BENEFICIARY'S CERTIFICATE STATING THAT THE MACHINERY IS NEW, UNUSED AND MANUFACTURED IN 2026.",
+     "kind": "beneficiary_certificate",
+     "originals": "",
+     "copies": "",
+     "needs": [
+      {
+       "id": "a",
+       "words": "STATING THAT THE MACHINERY IS NEW, UNUSED",
+       "topic": "other"
+      },
+      {
+       "id": "b",
+       "words": "MANUFACTURED IN 2026",
+       "topic": "other"
+      }
+     ]
+    }
+   ],
+   "conditions": [
+    {
+     "id": "47A-1",
+     "words": "ALL DOCUMENTS MUST BE ISSUED IN ENGLISH.",
+     "about": "documents",
+     "applies_to": []
+    },
+    {
+     "id": "47A-2",
+     "words": "DRAFTS MUST BE MARKED DRAWN UNDER BANCO MERCANTIL DEL GOLFO S.A. CREDIT NO. BMG-CDI-26-001942.",
+     "about": "documents",
+     "applies_to": [
+      "draft"
+     ]
+    },
+    {
+     "id": "47A-3",
+     "words": "A DISCREPANCY FEE OF EUR 75.00 IS PAYABLE FOR EACH SET OF DISCREPANT DOCUMENTS.",
+     "about": "bank",
+     "applies_to": []
+    }
+   ],
+   "concerns": [],
+   "amendments": [
+    {
+     "number": "01",
+     "date": "2026-10-30",
+     "changes": "Expiry date extended to 2027-01-08; port of loading changed to ALIAGA PORT, TURKEY; latest shipment date extended to 2026-12-18."
+    }
+   ],
+   "unclear": [],
+   "text_aimed_at_software": []
+  },
+  "by": "assistant"
+ },
+ "docs": {
+  "beneficiary-certificate.pdf": {
+   "hash": "f459e571f3c9ff07",
+   "credit": "eba7e2641489e839",
+   "reading": {
+    "kind": "beneficiary_certificate",
+    "title": "BENEFICIARY'S CERTIFICATE",
+    "several_documents": false,
+    "fulfils": [
+     "46A-6"
+    ],
+    "facts": [
+     {
+      "field": "date",
+      "value": "2026-12-15",
+      "words": "Date: 15 December 2026"
+     },
+     {
+      "field": "issuer",
+      "value": "EGE DOLUM MAKINA SANAYI A.S.",
+      "words": "EGE DOLUM MAKINA SANAYI A.S."
+     },
+     {
+      "field": "issuer_country",
+      "value": "TR",
+      "words": "35620 Izmir, Turkey"
+     },
+     {
+      "field": "signed",
+      "value": "yes",
+      "words": "Selin Aydemir, Export Sales Manager"
+     },
+     {
+      "field": "signed_by",
+      "value": "Selin Aydemir, Export Sales Manager",
+      "words": "Selin Aydemir, Export Sales Manager"
+     },
+     {
+      "field": "credit_number",
+      "value": "BMG-CDI-26-001942",
+      "words": "Re: L/C No. BMG-CDI-26-001942 dated 14 August 2026"
+     },
+     {
+      "field": "credit_date",
+      "value": "2026-08-14",
+      "words": "Re: L/C No. BMG-CDI-26-001942 dated 14 August 2026"
+     },
+     {
+      "field": "invoice_number",
+      "value": "EDM-2026-1764",
+      "words": "Invoice No. EDM-2026-1764."
+     },
+     {
+      "field": "goods",
+      "value": "ROTARY FILLING AND CAPPING LINE MODEL RFC-24/8",
+      "words": "ROTARY FILLING AND CAPPING LINE MODEL RFC-24/8."
+     },
+     {
+      "field": "statement",
+      "value": "We hereby certify that the machinery shipped under the above credit is new, unused and manufactured in 2026.",
+      "words": "We hereby certify that the machinery shipped under the above credit is new, unused and"
+     }
+    ],
+    "lines": [],
+    "checks": [
+     {
+      "id": "46A-6.a",
+      "met": "yes",
+      "words": "the machinery shipped under the above credit is new, unused and",
+      "why": "It certifies the machinery is new and unused."
+     },
+     {
+      "id": "46A-6.b",
+      "met": "yes",
+      "words": "manufactured in 2026.",
+      "why": "It certifies the machinery was manufactured in 2026."
+     },
+     {
+      "id": "47A-1",
+      "met": "yes",
+      "words": "We hereby certify that the machinery shipped under the above credit is new, unused and",
+      "why": "The certificate is written in English."
+     }
+    ],
+    "unclear": [],
+    "text_aimed_at_software": []
+   },
+   "by": "assistant"
+  },
+  "bill-of-lading.pdf": {
+   "hash": "af8d32ae5b2169cc",
+   "credit": "eba7e2641489e839",
+   "reading": {
+    "kind": "bill_of_lading",
+    "title": "BILL OF LADING",
+    "several_documents": false,
+    "fulfils": [
+     "46A-3"
+    ],
+    "facts": [
+     {
+      "field": "number",
+      "value": "LASL-IZM-VER-0098214",
+      "words": "LASL-IZM-VER-0098214"
+     },
+     {
+      "field": "date",
+      "value": "2026-12-14",
+      "words": "Izmir, 14 DEC 2026"
+     },
+     {
+      "field": "place_of_issue",
+      "value": "Izmir",
+      "words": "Izmir, 14 DEC 2026"
+     },
+     {
+      "field": "issuer",
+      "value": "LEVANT ATLANTIC SHIPPING LINE A.S.",
+      "words": "LEVANT ATLANTIC SHIPPING LINE A.S."
+     },
+     {
+      "field": "signed",
+      "value": "yes",
+      "words": "LEVANT ATLANTIC SHIPPING LINE A.S., as carrier"
+     },
+     {
+      "field": "signed_by",
+      "value": "LEVANT ATLANTIC SHIPPING LINE A.S., as carrier",
+      "words": "LEVANT ATLANTIC SHIPPING LINE A.S., as carrier"
+     },
+     {
+      "field": "signed_as",
+      "value": "carrier",
+      "words": "LEVANT ATLANTIC SHIPPING LINE A.S., as carrier"
+     },
+     {
+      "field": "marked",
+      "value": "ORIGINAL",
+      "words": "ORIGINAL"
+     },
+     {
+      "field": "originals_issued",
+      "value": "3",
+      "words": "3/3"
+     },
+     {
+      "field": "credit_number",
+      "value": "BMG-CDI-26-001942",
+      "words": "L/C No. BMG-CDI-26-001942"
+     },
+     {
+      "field": "shipper",
+      "value": "EGE DOLUM MAKINA SANAYI A.S.",
+      "words": "EGE DOLUM MAKINA SANAYI A.S."
+     },
+     {
+      "field": "consignee",
+      "value": "TO ORDER",
+      "words": "TO ORDER"
+     },
+     {
+      "field": "notify",
+      "value": "EMBOTELLADORA DEL GOLFO S.A. DE C.V., Av. Independencia 1420, 91700 Veracruz, Ver., Mexico",
+      "words": "EMBOTELLADORA DEL GOLFO S.A. DE C.V."
+     },
+     {
+      "field": "goods",
+      "value": "BOTTLE FILLING MACHINERY",
+      "words": "6 WOODEN CASES said to contain BOTTLE FILLING MACHINERY"
+     },
+     {
+      "field": "marks",
+      "value": "EDG VERACRUZ RFC-24/8 CASE NO. 1-UP",
+      "words": "EDG VERACRUZ"
+     },
+     {
+      "field": "packing",
+      "value": "6 WOODEN CASES",
+      "words": "6 WOODEN CASES said to contain BOTTLE FILLING MACHINERY"
+     },
+     {
+      "field": "packages",
+      "value": "6 WOODEN CASES",
+      "words": "6 WOODEN CASES said to contain BOTTLE FILLING MACHINERY"
+     },
+     {
+      "field": "gross_weight",
+      "value": "13980 KGS",
+      "words": "13,980 KGS"
+     },
+     {
+      "field": "measurement",
+      "value": "68.08 CBM",
+      "words": "68.08 CBM"
+     },
+     {
+      "field": "carrier",
+      "value": "LEVANT ATLANTIC SHIPPING LINE A.S.",
+      "words": "LEVANT ATLANTIC SHIPPING LINE A.S., as carrier"
+     },
+     {
+      "field": "vessel",
+      "value": "ADRIATIC HORIZON",
+      "words": "ADRIATIC HORIZON / 448W"
+     },
+     {
+      "field": "voyage",
+      "value": "448W",
+      "words": "ADRIATIC HORIZON / 448W"
+     },
+     {
+      "field": "port_of_loading",
+      "value": "Izmir, Turkey",
+      "words": "Izmir, Turkey"
+     },
+     {
+      "field": "port_of_discharge",
+      "value": "Veracruz, Mexico",
+      "words": "Veracruz, Mexico"
+     },
+     {
+      "field": "shipment_wording",
+      "value": "shipped",
+      "words": "SHIPPED on board the vessel named above in apparent good order and condition"
+     },
+     {
+      "field": "on_board_date",
+      "value": "2026-12-14",
+      "words": "14 DEC 2026"
+     },
+     {
+      "field": "on_board_vessel",
+      "value": "ADRIATIC HORIZON",
+      "words": "ADRIATIC HORIZON AT IZMIR"
+     },
+     {
+      "field": "on_board_port",
+      "value": "IZMIR",
+      "words": "ADRIATIC HORIZON AT IZMIR"
+     },
+     {
+      "field": "freight",
+      "value": "prepaid",
+      "words": "FREIGHT PREPAID"
+     },
+     {
+      "field": "container",
+      "value": "ADRU 620114-3",
+      "words": "Containers: ADRU 620114-3, ADRU 620377-9"
+     },
+     {
+      "field": "container",
+      "value": "ADRU 620377-9",
+      "words": "Containers: ADRU 620114-3, ADRU 620377-9"
+     }
+    ],
+    "lines": [],
+    "checks": [
+     {
+      "id": "46A-3.c",
+      "met": "yes",
+      "words": "TO ORDER",
+      "why": "The consignee box says TO ORDER."
+     },
+     {
+      "id": "46A-3.e",
+      "met": "yes",
+      "words": "FREIGHT PREPAID",
+      "why": "The bill is marked FREIGHT PREPAID."
+     },
+     {
+      "id": "46A-3.f",
+      "met": "yes",
+      "words": "EMBOTELLADORA DEL GOLFO S.A. DE C.V.",
+      "why": "The notify party is the applicant."
+     },
+     {
+      "id": "47A-1",
+      "met": "yes",
+      "words": "SHIPPED on board the vessel named above in apparent good order and condition",
+      "why": "The document is in English."
+     },
+     {
+      "id": "LOADING",
+      "met": "no",
+      "words": "Izmir, Turkey",
+      "why": "The bill shows the goods loaded at Izmir, Turkey, but the credit wants Aliaga Port, Turkey."
+     },
+     {
+      "id": "DISCHARGE",
+      "met": "yes",
+      "words": "Veracruz, Mexico",
+      "why": "The port of discharge is Veracruz, Mexico."
+     }
+    ],
+    "unclear": [],
+    "text_aimed_at_software": []
+   },
+   "by": "assistant"
+  },
+  "certificate-of-origin.pdf": {
+   "hash": "ce3ca051173ee476",
+   "credit": "eba7e2641489e839",
+   "reading": {
+    "kind": "certificate_of_origin",
+    "title": "CERTIFICATE OF ORIGIN",
+    "several_documents": false,
+    "fulfils": [
+     "46A-5"
+    ],
+    "facts": [
+     {
+      "field": "number",
+      "value": "WACC-2026-E-077412",
+      "words": "WACC-2026-E-077412"
+     },
+     {
+      "field": "date",
+      "value": "2026-12-15",
+      "words": "Izmir, 15 December 2026"
+     },
+     {
+      "field": "place_of_issue",
+      "value": "Izmir",
+      "words": "Izmir, 15 December 2026"
+     },
+     {
+      "field": "issuer",
+      "value": "WESTERN ANATOLIA CHAMBER OF COMMERCE",
+      "words": "WESTERN ANATOLIA CHAMBER OF COMMERCE"
+     },
+     {
+      "field": "issuer_country",
+      "value": "TR",
+      "words": "Ataturk Caddesi 126, 35210 Izmir, Turkey"
+     },
+     {
+      "field": "signed",
+      "value": "yes",
+      "words": "Western Anatolia Chamber of Commerce"
+     },
+     {
+      "field": "signed_by",
+      "value": "Western Anatolia Chamber of Commerce",
+      "words": "Western Anatolia Chamber of Commerce"
+     },
+     {
+      "field": "credit_number",
+      "value": "BMG-CDI-26-001942",
+      "words": "L/C No. BMG-CDI-26-001942"
+     },
+     {
+      "field": "invoice_number",
+      "value": "EDM-2026-1764",
+      "words": "No. EDM-2026-1764 dated 10 December 2026"
+     },
+     {
+      "field": "invoice_date",
+      "value": "2026-12-10",
+      "words": "No. EDM-2026-1764 dated 10 December 2026"
+     },
+     {
+      "field": "shipper",
+      "value": "EGE DOLUM MAKINA SANAYI A.S.",
+      "words": "EGE DOLUM MAKINA SANAYI A.S."
+     },
+     {
+      "field": "consignee",
+      "value": "EMBOTELLADORA DEL GOLFO S.A. DE C.V. Veracruz, Mexico",
+      "words": "EMBOTELLADORA DEL GOLFO S.A. DE C.V."
+     },
+     {
+      "field": "goods",
+      "value": "ROTARY FILLING AND CAPPING LINE MODEL RFC-24/8 (bottle filling machinery)",
+      "words": "ROTARY FILLING AND CAPPING LINE MODEL RFC-24/8 (bottle filling machinery)"
+     },
+     {
+      "field": "origin",
+      "value": "TR",
+      "words": "TURKEY"
+     },
+     {
+      "field": "statement",
+      "value": "We certify that the goods described above are of Turkish origin.",
+      "words": "We certify that the goods described above are of Turkish origin."
+     }
+    ],
+    "lines": [],
+    "checks": [
+     {
+      "id": "46A-5.a",
+      "met": "yes",
+      "words": "WESTERN ANATOLIA CHAMBER OF COMMERCE",
+      "why": "It is issued by a chamber of commerce."
+     },
+     {
+      "id": "46A-5.b",
+      "met": "yes",
+      "words": "We certify that the goods described above are of Turkish origin.",
+      "why": "It certifies the goods are of Turkish origin."
+     },
+     {
+      "id": "47A-1",
+      "met": "yes",
+      "words": "We certify that the goods described above are of Turkish origin.",
+      "why": "The certificate is written in English."
+     }
+    ],
+    "unclear": [],
+    "text_aimed_at_software": []
+   },
+   "by": "assistant"
+  },
+  "commercial-invoice.pdf": {
+   "hash": "3e1398275a401b86",
+   "credit": "eba7e2641489e839",
+   "reading": {
+    "kind": "commercial_invoice",
+    "title": "COMMERCIAL INVOICE",
+    "several_documents": false,
+    "fulfils": [
+     "46A-1"
+    ],
+    "facts": [
+     {
+      "field": "number",
+      "value": "EDM-2026-1764",
+      "words": "EDM-2026-1764"
+     },
+     {
+      "field": "date",
+      "value": "2026-12-10",
+      "words": "10 December 2026"
+     },
+     {
+      "field": "issuer",
+      "value": "EGE DOLUM MAKINA SANAYI A.S.",
+      "words": "EGE DOLUM MAKINA SANAYI A.S."
+     },
+     {
+      "field": "issuer_country",
+      "value": "TR",
+      "words": "35620 Izmir, Turkey"
+     },
+     {
+      "field": "signed",
+      "value": "yes",
+      "words": "Selin Aydemir, Export Sales Manager"
+     },
+     {
+      "field": "signed_by",
+      "value": "Selin Aydemir, Export Sales Manager",
+      "words": "Selin Aydemir, Export Sales Manager"
+     },
+     {
+      "field": "credit_number",
+      "value": "BMG-CDI-26-001942",
+      "words": "L/C No. BMG-CDI-26-001942 dated 14 August 2026"
+     },
+     {
+      "field": "credit_date",
+      "value": "2026-08-14",
+      "words": "L/C No. BMG-CDI-26-001942 dated 14 August 2026"
+     },
+     {
+      "field": "contract_number",
+      "value": "EDM-PI-2026-0388",
+      "words": "EDM-PI-2026-0388"
+     },
+     {
+      "field": "seller",
+      "value": "EGE DOLUM MAKINA SANAYI A.S.",
+      "words": "EGE DOLUM MAKINA SANAYI A.S."
+     },
+     {
+      "field": "seller_country",
+      "value": "TR",
+      "words": "35620 Izmir, Turkey"
+     },
+     {
+      "field": "buyer",
+      "value": "EMBOTELLADORA DEL GOLFO S.A. DE C.V.",
+      "words": "EMBOTELLADORA DEL GOLFO S.A. DE C.V."
+     },
+     {
+      "field": "buyer_country",
+      "value": "MX",
+      "words": "91700 Veracruz, Ver., Mexico"
+     },
+     {
+      "field": "goods",
+      "value": "ROTARY FILLING AND CAPPING LINE MODEL RFC-24/8. PART SHIPMENT 1 OF 2: FILLING MONOBLOCK ONLY. CAPPING UNIT AND SPARE PARTS KIT TO FOLLOW BY SEPARATE SHIPMENT. AS PER PROFORMA INVOICE NO. EDM-PI-2026-0388",
+      "words": "ROTARY FILLING AND CAPPING LINE MODEL RFC-24/8. PART SHIPMENT 1 OF 2:"
+     },
+     {
+      "field": "origin",
+      "value": "TR",
+      "words": "Turkey"
+     },
+     {
+      "field": "trade_term",
+      "value": "CIF VERACRUZ INCOTERMS 2020",
+      "words": "CIF VERACRUZ INCOTERMS 2020"
+     },
+     {
+      "field": "packing",
+      "value": "6 seaworthy wooden cases",
+      "words": "6 seaworthy wooden cases"
+     },
+     {
+      "field": "quantity",
+      "value": "1 SET",
+      "words": "1 SET"
+     },
+     {
+      "field": "packages",
+      "value": "6 wooden cases",
+      "words": "6 seaworthy wooden cases"
+     },
+     {
+      "field": "currency",
+      "value": "EUR",
+      "words": "EUR 214,800.00"
+     },
+     {
+      "field": "amount",
+      "value": "214800",
+      "words": "EUR 214,800.00"
+     },
+     {
+      "field": "vessel",
+      "value": "ADRIATIC HORIZON",
+      "words": "ADRIATIC HORIZON"
+     },
+     {
+      "field": "port_of_loading",
+      "value": "Izmir, Turkey",
+      "words": "From Izmir, Turkey to Veracruz, Mexico per MV"
+     },
+     {
+      "field": "port_of_discharge",
+      "value": "Veracruz, Mexico",
+      "words": "From Izmir, Turkey to Veracruz, Mexico per MV"
+     }
+    ],
+    "lines": [
+     {
+      "item": "1",
+      "description": "ROTARY FILLING AND CAPPING LINE MODEL RFC-24/8. PART SHIPMENT 1 OF 2: FILLING MONOBLOCK ONLY. CAPPING UNIT AND SPARE PARTS KIT TO FOLLOW BY SEPARATE SHIPMENT. AS PER PROFORMA INVOICE NO. EDM-PI-2026-0388",
+      "quantity": "1",
+      "unit": "SET",
+      "unit_price": "",
+      "amount": "214800"
+     }
+    ],
+    "checks": [
+     {
+      "id": "47A-1",
+      "met": "yes",
+      "words": "DESCRIPTION OF GOODS",
+      "why": "The document is in English."
+     },
+     {
+      "id": "GOODS",
+      "met": "no",
+      "words": "PART SHIPMENT 1 OF 2: FILLING MONOBLOCK ONLY. CAPPING UNIT AND SPARE PARTS KIT TO FOLLOW",
+      "why": "The invoice covers only the filling monoblock as part shipment 1 of 2, with the capping unit and spare parts kit to follow, and leaves out the capacity of 12,000 bottles per hour and the standard accessories; the credit wants the complete set with all of these."
+     }
+    ],
+    "unclear": [
+     {
+      "field": "quantity",
+      "why": "The quantity box says \"1 SET (part)\", and the description says it is only part of the set, so 1 SET is not a complete set."
+     }
+    ],
+    "text_aimed_at_software": []
+   },
+   "by": "assistant"
+  },
+  "draft.pdf": {
+   "hash": "fb5921b67d6cc8ee",
+   "credit": "eba7e2641489e839",
+   "reading": {
+    "kind": "draft",
+    "title": "BILL OF EXCHANGE",
+    "several_documents": false,
+    "fulfils": [
+     "DRAFT"
+    ],
+    "facts": [
+     {
+      "field": "number",
+      "value": "EDM/BE/2026/117",
+      "words": "EDM/BE/2026/117"
+     },
+     {
+      "field": "date",
+      "value": "2026-12-16",
+      "words": "Izmir, 16 December 2026"
+     },
+     {
+      "field": "place_of_issue",
+      "value": "Izmir",
+      "words": "Izmir, 16 December 2026"
+     },
+     {
+      "field": "issuer",
+      "value": "EGE DOLUM MAKINA SANAYI A.S.",
+      "words": "EGE DOLUM MAKINA SANAYI A.S."
+     },
+     {
+      "field": "issuer_country",
+      "value": "TR",
+      "words": "35620 Izmir, Turkey"
+     },
+     {
+      "field": "signed",
+      "value": "yes",
+      "words": "Selin Aydemir, Export Sales Manager"
+     },
+     {
+      "field": "signed_by",
+      "value": "Selin Aydemir, Export Sales Manager",
+      "words": "Selin Aydemir, Export Sales Manager"
+     },
+     {
+      "field": "credit_number",
+      "value": "BMG-CDI-26-001942",
+      "words": "Credit No. BMG-CDI-26-001942 dated 14 August 2026."
+     },
+     {
+      "field": "credit_date",
+      "value": "2026-08-14",
+      "words": "Credit No. BMG-CDI-26-001942 dated 14 August 2026."
+     },
+     {
+      "field": "drawer",
+      "value": "EGE DOLUM MAKINA SANAYI A.S.",
+      "words": "EGE DOLUM MAKINA SANAYI A.S."
+     },
+     {
+      "field": "drawee",
+      "value": "BANCO MERCANTIL DEL GOLFO S.A.",
+      "words": "BANCO MERCANTIL DEL GOLFO S.A."
+     },
+     {
+      "field": "payee",
+      "value": "AEGEAN TRADE BANK A.S.",
+      "words": "pay to the order of AEGEAN TRADE BANK A.S."
+     },
+     {
+      "field": "currency",
+      "value": "EUR",
+      "words": "EUR 214,800.00"
+     },
+     {
+      "field": "amount",
+      "value": "214800",
+      "words": "EUR 214,800.00"
+     },
+     {
+      "field": "amount_in_words",
+      "value": "EUROS TWO HUNDRED FOURTEEN THOUSAND EIGHT HUNDRED ONLY",
+      "words": "EUROS TWO HUNDRED FOURTEEN THOUSAND EIGHT HUNDRED ONLY"
+     },
+     {
+      "field": "tenor",
+      "value": "AT SIGHT",
+      "words": "AT SIGHT"
+     }
+    ],
+    "lines": [],
+    "checks": [
+     {
+      "id": "47A-1",
+      "met": "yes",
+      "words": "At sight of this sole Bill of Exchange pay to the order of",
+      "why": "The document is in English."
+     },
+     {
+      "id": "47A-2",
+      "met": "yes",
+      "words": "Drawn under BANCO MERCANTIL DEL GOLFO S.A. Credit No. BMG-CDI-26-001942",
+      "why": "The draft carries the drawn-under wording with the issuing bank and the credit number."
+     },
+     {
+      "id": "TENOR",
+      "met": "no",
+      "words": "AT SIGHT",
+      "why": "The draft is payable at sight, but the credit wants 90 days after the bill of lading date."
+     }
+    ],
+    "unclear": [],
+    "text_aimed_at_software": []
+   },
+   "by": "assistant"
+  },
+  "insurance-policy.pdf": {
+   "hash": "47b2318882203aae",
+   "credit": "eba7e2641489e839",
+   "reading": {
+    "kind": "insurance",
+    "title": "MARINE CARGO INSURANCE POLICY",
+    "several_documents": false,
+    "fulfils": [
+     "46A-4"
+    ],
+    "facts": [
+     {
+      "field": "number",
+      "value": "AMS/CARGO/26/40071",
+      "words": "AMS/CARGO/26/40071"
+     },
+     {
+      "field": "date",
+      "value": "2026-12-11",
+      "words": "Izmir, 11 December 2026"
+     },
+     {
+      "field": "place_of_issue",
+      "value": "Izmir",
+      "words": "Izmir, 11 December 2026"
+     },
+     {
+      "field": "issuer",
+      "value": "ANATOLIA MARINE SIGORTA A.S.",
+      "words": "ANATOLIA MARINE SIGORTA A.S."
+     },
+     {
+      "field": "issuer_country",
+      "value": "TR",
+      "words": "Cumhuriyet Bulvari 212, Alsancak, 35220 Izmir, Turkey"
+     },
+     {
+      "field": "signed",
+      "value": "yes",
+      "words": "Authorised signatory, Cargo Underwriting"
+     },
+     {
+      "field": "signed_by",
+      "value": "For ANATOLIA MARINE SIGORTA A.S., Authorised signatory, Cargo Underwriting",
+      "words": "Authorised signatory, Cargo Underwriting"
+     },
+     {
+      "field": "originals_issued",
+      "value": "1",
+      "words": "1 (one)"
+     },
+     {
+      "field": "credit_number",
+      "value": "BMG-CDI-26-001942",
+      "words": "L/C No. BMG-CDI-26-001942"
+     },
+     {
+      "field": "invoice_number",
+      "value": "EDM-2026-1764",
+      "words": "invoice No. EDM-2026-1764"
+     },
+     {
+      "field": "insured",
+      "value": "EGE DOLUM MAKINA SANAYI A.S.",
+      "words": "EGE DOLUM MAKINA SANAYI A.S."
+     },
+     {
+      "field": "goods",
+      "value": "ROTARY FILLING AND CAPPING LINE MODEL RFC-24/8",
+      "words": "6 WOODEN CASES ROTARY FILLING AND CAPPING LINE MODEL RFC-24/8, invoice No. EDM-2026-1764"
+     },
+     {
+      "field": "packing",
+      "value": "6 WOODEN CASES",
+      "words": "6 WOODEN CASES ROTARY FILLING AND CAPPING LINE MODEL RFC-24/8"
+     },
+     {
+      "field": "packages",
+      "value": "6 WOODEN CASES",
+      "words": "6 WOODEN CASES ROTARY FILLING AND CAPPING LINE MODEL RFC-24/8"
+     },
+     {
+      "field": "currency",
+      "value": "USD",
+      "words": "USD 265,000.00"
+     },
+     {
+      "field": "vessel",
+      "value": "ADRIATIC HORIZON",
+      "words": "MV ADRIATIC HORIZON, voyage 448W"
+     },
+     {
+      "field": "voyage",
+      "value": "448W",
+      "words": "MV ADRIATIC HORIZON, voyage 448W"
+     },
+     {
+      "field": "insurance_type",
+      "value": "policy",
+      "words": "MARINE CARGO INSURANCE POLICY"
+     },
+     {
+      "field": "sum_insured",
+      "value": "265000",
+      "words": "USD 265,000.00"
+     },
+     {
+      "field": "risk",
+      "value": "icc_a",
+      "words": "Institute Cargo Clauses (A) 1.1.2009"
+     },
+     {
+      "field": "risk",
+      "value": "war",
+      "words": "Institute War Clauses (Cargo) 1.1.2009"
+     },
+     {
+      "field": "risk",
+      "value": "strikes",
+      "words": "Institute Strikes Clauses (Cargo) 1.1.2009"
+     },
+     {
+      "field": "cover_from",
+      "value": "the seller's warehouse at Izmir, Turkey",
+      "words": "from the seller's warehouse at Izmir, Turkey"
+     },
+     {
+      "field": "cover_to",
+      "value": "the buyer's warehouse at Veracruz, Mexico",
+      "words": "to the buyer's warehouse at Veracruz, Mexico"
+     },
+     {
+      "field": "claims_payable_at",
+      "value": "Veracruz, Mexico, in USD, through Ajustadores del Golfo S.C.",
+      "words": "Veracruz, Mexico, in USD, through Ajustadores del Golfo S.C."
+     }
+    ],
+    "lines": [],
+    "checks": [
+     {
+      "id": "46A-4.d",
+      "met": "yes",
+      "words": "Warehouse to warehouse: from the seller's warehouse at Izmir, Turkey to the buyer's warehouse",
+      "why": "The cover runs from the seller's warehouse to the buyer's warehouse."
+     },
+     {
+      "id": "46A-4.e",
+      "met": "yes",
+      "words": "Veracruz, Mexico, in USD",
+      "why": "Claims are payable at Veracruz, Mexico."
+     },
+     {
+      "id": "47A-1",
+      "met": "yes",
+      "words": "Warehouse to warehouse: from the seller's warehouse",
+      "why": "The document is in English."
+     },
+     {
+      "id": "ROUTE",
+      "met": "yes",
+      "words": "from the seller's warehouse at Izmir, Turkey to the buyer's warehouse at Veracruz, Mexico",
+      "why": "Cover starts at the seller's warehouse at Izmir, before the goods reach a port of loading, and runs through to the buyer's warehouse at Veracruz."
+     }
+    ],
+    "unclear": [],
+    "text_aimed_at_software": []
+   },
+   "by": "assistant"
+  },
+  "packing-list.pdf": {
+   "hash": "b510f2e11983c437",
+   "credit": "eba7e2641489e839",
+   "reading": {
+    "kind": "packing_list",
+    "title": "PACKING LIST",
+    "several_documents": false,
+    "fulfils": [
+     "46A-2"
+    ],
+    "facts": [
+     {
+      "field": "number",
+      "value": "EDM-PL-2026-1764",
+      "words": "EDM-PL-2026-1764"
+     },
+     {
+      "field": "date",
+      "value": "2026-12-10",
+      "words": "10 December 2026"
+     },
+     {
+      "field": "issuer",
+      "value": "EGE DOLUM MAKINA SANAYI A.S.",
+      "words": "EGE DOLUM MAKINA SANAYI A.S."
+     },
+     {
+      "field": "issuer_country",
+      "value": "TR",
+      "words": "35620 Izmir, Turkey"
+     },
+     {
+      "field": "signed",
+      "value": "yes",
+      "words": "Selin Aydemir, Export Sales Manager"
+     },
+     {
+      "field": "signed_by",
+      "value": "Selin Aydemir, Export Sales Manager",
+      "words": "Selin Aydemir, Export Sales Manager"
+     },
+     {
+      "field": "credit_number",
+      "value": "BMG-CDI-26-001942",
+      "words": "L/C No. BMG-CDI-26-001942 dated 14 August 2026"
+     },
+     {
+      "field": "credit_date",
+      "value": "2026-08-14",
+      "words": "L/C No. BMG-CDI-26-001942 dated 14 August 2026"
+     },
+     {
+      "field": "invoice_number",
+      "value": "EDM-2026-1764",
+      "words": "No. EDM-2026-1764 dated 10 December 2026"
+     },
+     {
+      "field": "invoice_date",
+      "value": "2026-12-10",
+      "words": "No. EDM-2026-1764 dated 10 December 2026"
+     },
+     {
+      "field": "goods",
+      "value": "ROTARY FILLING AND CAPPING LINE MODEL RFC-24/8",
+      "words": "ROTARY FILLING AND CAPPING LINE MODEL RFC-24/8"
+     },
+     {
+      "field": "marks",
+      "value": "EDG VERACRUZ / RFC-24/8 / CASE NO. 1-UP",
+      "words": "EDG VERACRUZ / RFC-24/8 / CASE NO. 1-UP"
+     },
+     {
+      "field": "packing",
+      "value": "6 WOODEN CASES",
+      "words": "6 WOODEN CASES"
+     },
+     {
+      "field": "packages",
+      "value": "6 WOODEN CASES",
+      "words": "6 WOODEN CASES"
+     },
+     {
+      "field": "gross_weight",
+      "value": "13980 KGS",
+      "words": "13,980 KGS"
+     },
+     {
+      "field": "net_weight",
+      "value": "12800 KGS",
+      "words": "12,800 KGS"
+     },
+     {
+      "field": "measurement",
+      "value": "68.08 CBM",
+      "words": "68.08 CBM"
+     },
+     {
+      "field": "container",
+      "value": "ADRU 620114-3",
+      "words": "ADRU 620114-3, ADRU 620377-9"
+     },
+     {
+      "field": "container",
+      "value": "ADRU 620377-9",
+      "words": "ADRU 620114-3, ADRU 620377-9"
+     }
+    ],
+    "lines": [],
+    "checks": [
+     {
+      "id": "46A-2.b",
+      "met": "yes",
+      "words": "GROSS WEIGHT (KG)",
+      "why": "The gross weight is shown for each case and in total."
+     },
+     {
+      "id": "46A-2.c",
+      "met": "yes",
+      "words": "NET WEIGHT (KG)",
+      "why": "The net weight is shown for each case and in total."
+     },
+     {
+      "id": "46A-2.d",
+      "met": "yes",
+      "words": "DIMENSIONS L X W X H (CM)",
+      "why": "Length, width and height are shown for each of the six cases."
+     },
+     {
+      "id": "47A-1",
+      "met": "yes",
+      "words": "Filling monoblock, lower frame",
+      "why": "The document is in English."
+     }
+    ],
+    "unclear": [],
+    "text_aimed_at_software": []
+   },
+   "by": "assistant"
+  }
+ }
+}

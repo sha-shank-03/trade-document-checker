@@ -1,0 +1,44 @@
+:root { --ink: #1c2330; --soft: #5b6676; --line: #d9dee6; --bg: #f5f6f8; --card: #fff; --bad: #b42318; --warn: #b54708; --look: #175cd3; --ok: #067647; }
+* { box-sizing: border-box; }
+body { margin: 0; font: 15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--ink); background: var(--bg); }
+header { display: flex; gap: 24px; justify-content: space-between; align-items: flex-start; padding: 16px 24px; background: var(--card); border-bottom: 1px solid var(--line); }
+h1 { margin: 0; font-size: 20px; }
+h2 { font-size: 15px; margin: 28px 0 8px; }
+header p { margin: 4px 0 0; color: var(--soft); }
+#standing { text-align: right; max-width: 52%; }
+#standing strong { display: block; font-size: 16px; }
+#standing strong.bad { color: var(--bad); } #standing strong.warn { color: var(--warn); } #standing strong.ok { color: var(--ok); }
+#standing span { display: block; color: var(--soft); margin: 2px 0 6px; }
+#standing label { color: var(--soft); font-size: 13px; }
+#error { margin: 12px 24px; padding: 10px 14px; background: #fef3f2; border: 1px solid #fda29b; border-radius: 8px; color: var(--bad); }
+main { display: grid; grid-template-columns: minmax(380px, 46%) 1fr; gap: 20px; padding: 20px 24px; align-items: start; }
+#right { position: sticky; top: 16px; }
+#viewer, #picture { width: 100%; height: calc(100vh - 150px); border: 1px solid var(--line); border-radius: 8px; background: var(--card); }
+#picture { object-fit: contain; }
+#files, #filters { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+button { font: inherit; padding: 5px 10px; border: 1px solid var(--line); border-radius: 6px; background: var(--card); color: var(--ink); cursor: pointer; }
+button:hover { border-color: var(--soft); }
+button.on { background: var(--ink); color: #fff; border-color: var(--ink); }
+button .n { color: var(--soft); margin-left: 4px; } button.on .n { color: #cfd6e2; }
+.finding { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--soft); border-radius: 8px; padding: 12px 14px; margin-bottom: 10px; }
+.finding.discrepancy { border-left-color: var(--bad); } .finding.likely { border-left-color: var(--warn); } .finding.check { border-left-color: var(--look); }
+.finding.decided { opacity: .72; }
+.finding h3 { margin: 0 0 4px; font-size: 15px; }
+.finding .tag { font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: .03em; margin-right: 8px; }
+.discrepancy .tag { color: var(--bad); } .likely .tag { color: var(--warn); } .check .tag { color: var(--look); } .note .tag { color: var(--soft); }
+.finding p { margin: 4px 0; }
+.finding .file { color: var(--soft); font-size: 13px; cursor: pointer; text-decoration: underline; background: none; border: 0; padding: 0; }
+dl { display: grid; grid-template-columns: 110px 1fr; gap: 2px 10px; margin: 8px 0; font-size: 13.5px; }
+dt { color: var(--soft); } dd { margin: 0; }
+dd.words { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12.5px; background: var(--bg); padding: 2px 6px; border-radius: 4px; overflow-wrap: anywhere; }
+.actions { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-top: 8px; }
+.actions input { font: inherit; padding: 5px 8px; border: 1px solid var(--line); border-radius: 6px; flex: 1; min-width: 180px; }
+.decision { font-size: 13.5px; color: var(--ok); font-weight: 600; }
+ul { margin: 0; padding-left: 20px; } li { margin: 3px 0; }
+li.missing { color: var(--bad); font-weight: 600; }
+.letter { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 10px 14px; margin-bottom: 10px; }
+.letter h3 { margin: 0 0 6px; font-size: 14px; }
+.letter pre { white-space: pre-wrap; font: 13px/1.45 ui-monospace, SFMono-Regular, Menlo, monospace; margin: 0 0 8px; }
+.small, #letters-note, #saved { color: var(--soft); font-size: 13px; }
+h2.level { margin-top: 18px; }
+@media (max-width: 900px) { main { grid-template-columns: 1fr; } #right { position: static; } header { flex-direction: column; } #standing { text-align: left; max-width: none; } }

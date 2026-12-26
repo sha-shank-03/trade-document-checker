@@ -1,0 +1,30 @@
+{
+  "name": "trade-document-checker",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Checks export documents against the letter of credit before the bank does, and waits for your yes.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "lc": "node --disable-warning=ExperimentalWarning src/cli.ts",
+    "demo": "node --disable-warning=ExperimentalWarning src/cli.ts demo",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "node --disable-warning=ExperimentalWarning --test \"tests/**/*.test.ts\"",
+    "eval": "node --disable-warning=ExperimentalWarning evals/run.ts",
+    "eval:live": "node --disable-warning=ExperimentalWarning evals/run.ts --live",
+    "check": "npm run typecheck && npm test && npm run eval"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.25.0",
+    "fflate": "^0.8.4",
+    "unpdf": "^3.1.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2"
+  }
+}

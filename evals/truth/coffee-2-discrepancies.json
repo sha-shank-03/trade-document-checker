@@ -1,0 +1,1434 @@
+{
+ "about": "The classic reasons for refusal: shipped a day late, presented late, the wrong grade on the invoice, freight collect instead of prepaid, a weight that differs between two documents, insurance for 100% instead of 110% and dated after shipment, and two digits swapped in the credit number.",
+ "present": "2026-12-09",
+ "expect": [
+  "LATE_SHIPMENT@bill-of-lading.pdf",
+  "LATE_PRESENTATION@",
+  "GOODS_DESCRIPTION@commercial-invoice.pdf",
+  "CLAUSE_NOT_MET@bill-of-lading.pdf",
+  "CONFLICT@bill-of-lading.pdf",
+  "UNDERINSURED@insurance-certificate.pdf",
+  "INSURANCE_LATE@insurance-certificate.pdf",
+  "WRONG_LC_NUMBER@certificate-of-origin.pdf"
+ ],
+ "checks": [],
+ "credit": {
+  "facts": [
+   {
+    "field": "number",
+    "value": "HHB-IM-2026-004187",
+    "words": "HHB-IM-2026-004187"
+   },
+   {
+    "field": "issue_date",
+    "value": "2026-09-28",
+    "words": "Date of Issue 260928"
+   },
+   {
+    "field": "rules",
+    "value": "UCP LATEST VERSION",
+    "words": "UCP LATEST VERSION"
+   },
+   {
+    "field": "expiry_date",
+    "value": "2026-12-10",
+    "words": "261210 VIETNAM"
+   },
+   {
+    "field": "expiry_place",
+    "value": "VIETNAM",
+    "words": "261210 VIETNAM"
+   },
+   {
+    "field": "expiry_country",
+    "value": "VN",
+    "words": "261210 VIETNAM"
+   },
+   {
+    "field": "applicant",
+    "value": "NORDKAFFEE IMPORT GMBH",
+    "words": "NORDKAFFEE IMPORT GMBH"
+   },
+   {
+    "field": "applicant_address",
+    "value": "SPEICHERSTRASSE 14, 20457 HAMBURG, GERMANY",
+    "words": "SPEICHERSTRASSE 14"
+   },
+   {
+    "field": "applicant_country",
+    "value": "DE",
+    "words": "20457 HAMBURG, GERMANY"
+   },
+   {
+    "field": "beneficiary",
+    "value": "SAIGON HIGHLAND COFFEE EXPORT COMPANY LIMITED",
+    "words": "SAIGON HIGHLAND COFFEE EXPORT COMPANY LIMITED"
+   },
+   {
+    "field": "beneficiary_country",
+    "value": "VN",
+    "words": "HO CHI MINH CITY, VIETNAM"
+   },
+   {
+    "field": "issuing_bank",
+    "value": "HANSEATIC HANDELSBANK AG",
+    "words": "HNSBDEH0XXX HANSEATIC HANDELSBANK AG, HAMBURG"
+   },
+   {
+    "field": "advising_bank",
+    "value": "MEKONG COMMERCIAL BANK",
+    "words": "MKCBVNV0XXX MEKONG COMMERCIAL BANK, HO CHI MINH CITY"
+   },
+   {
+    "field": "currency",
+    "value": "USD",
+    "words": "USD148500,00"
+   },
+   {
+    "field": "amount",
+    "value": "148500.00",
+    "words": "USD148500,00"
+   },
+   {
+    "field": "available_with",
+    "value": "ANY BANK IN VIETNAM",
+    "words": "ANY BANK IN VIETNAM"
+   },
+   {
+    "field": "available_by",
+    "value": "negotiation",
+    "words": "BY NEGOTIATION"
+   },
+   {
+    "field": "draft_tenor",
+    "value": "AT SIGHT",
+    "words": "AT SIGHT"
+   },
+   {
+    "field": "drawee",
+    "value": "HANSEATIC HANDELSBANK AG",
+    "words": "HANSEATIC HANDELSBANK AG, HAMBURG"
+   },
+   {
+    "field": "partial_shipments",
+    "value": "not allowed",
+    "words": "NOT ALLOWED"
+   },
+   {
+    "field": "transhipment",
+    "value": "allowed",
+    "words": "Transhipment ALLOWED"
+   },
+   {
+    "field": "port_of_loading",
+    "value": "HO CHI MINH CITY PORT, VIETNAM",
+    "words": "HO CHI MINH CITY PORT, VIETNAM"
+   },
+   {
+    "field": "port_of_discharge",
+    "value": "HAMBURG, GERMANY",
+    "words": "HAMBURG, GERMANY"
+   },
+   {
+    "field": "latest_shipment_date",
+    "value": "2026-11-15",
+    "words": "Latest Date of Shipment 261115"
+   },
+   {
+    "field": "presentation_days",
+    "value": "21",
+    "words": "Period for Presentation in Days 21"
+   },
+   {
+    "field": "goods",
+    "value": "54 MT VIETNAM ROBUSTA COFFEE BEANS GRADE 1, SCREEN 16, WET POLISHED, CROP 2026, AT USD 2,750.00 PER MT, PACKED IN NEW JUTE BAGS OF 60 KG NET. CIF HAMBURG INCOTERMS 2020",
+    "words": "54 MT VIETNAM ROBUSTA COFFEE BEANS GRADE 1, SCREEN 16, WET POLISHED,"
+   },
+   {
+    "field": "trade_term",
+    "value": "CIF HAMBURG INCOTERMS 2020",
+    "words": "CIF HAMBURG INCOTERMS 2020"
+   },
+   {
+    "field": "packing",
+    "value": "NEW JUTE BAGS OF 60 KG NET",
+    "words": "PACKED IN NEW JUTE BAGS OF 60 KG NET"
+   },
+   {
+    "field": "insurance_percent",
+    "value": "110",
+    "words": "110 PCT OF INVOICE VALUE"
+   },
+   {
+    "field": "insurance_risk",
+    "value": "icc_a",
+    "words": "INSTITUTE CARGO CLAUSES (A)"
+   },
+   {
+    "field": "insurance_risk",
+    "value": "war",
+    "words": "INSTITUTE WAR CLAUSES (CARGO)"
+   },
+   {
+    "field": "discrepancy_fee",
+    "value": "USD 90.00",
+    "words": "A DISCREPANCY FEE OF USD 90.00"
+   },
+   {
+    "field": "confirmation",
+    "value": "WITHOUT",
+    "words": "WITHOUT"
+   }
+  ],
+  "items": [
+   {
+    "name": "VIETNAM ROBUSTA COFFEE BEANS GRADE 1",
+    "quantity": "54",
+    "unit": "MT",
+    "unit_price": "2750",
+    "tolerance": "",
+    "about": false
+   }
+  ],
+  "documents": [
+   {
+    "id": "46A-1",
+    "words": "SIGNED COMMERCIAL INVOICE IN 3 ORIGINALS.",
+    "kind": "commercial_invoice",
+    "originals": "3",
+    "copies": "",
+    "needs": [
+     {
+      "id": "a",
+      "words": "SIGNED",
+      "topic": "signed"
+     },
+     {
+      "id": "b",
+      "words": "IN 3 ORIGINALS",
+      "topic": "copies"
+     }
+    ]
+   },
+   {
+    "id": "46A-2",
+    "words": "PACKING LIST IN 3 ORIGINALS.",
+    "kind": "packing_list",
+    "originals": "3",
+    "copies": "",
+    "needs": [
+     {
+      "id": "a",
+      "words": "IN 3 ORIGINALS",
+      "topic": "copies"
+     }
+    ]
+   },
+   {
+    "id": "46A-3",
+    "words": "FULL SET OF CLEAN ON BOARD OCEAN BILLS OF LADING MADE OUT TO ORDER OF HANSEATIC HANDELSBANK AG, MARKED FREIGHT PREPAID AND NOTIFY APPLICANT.",
+    "kind": "bill_of_lading",
+    "originals": "FULL SET",
+    "copies": "",
+    "needs": [
+     {
+      "id": "a",
+      "words": "FULL SET",
+      "topic": "copies"
+     },
+     {
+      "id": "b",
+      "words": "CLEAN ON BOARD",
+      "topic": "clean_on_board"
+     },
+     {
+      "id": "c",
+      "words": "MADE OUT TO ORDER OF HANSEATIC HANDELSBANK AG",
+      "topic": "other"
+     },
+     {
+      "id": "d",
+      "words": "MARKED FREIGHT PREPAID",
+      "topic": "other"
+     },
+     {
+      "id": "e",
+      "words": "NOTIFY APPLICANT",
+      "topic": "other"
+     }
+    ]
+   },
+   {
+    "id": "46A-4",
+    "words": "INSURANCE POLICY OR CERTIFICATE IN DUPLICATE, ENDORSED IN BLANK, FOR 110 PCT OF INVOICE VALUE, COVERING INSTITUTE CARGO CLAUSES (A) AND INSTITUTE WAR CLAUSES (CARGO), CLAIMS PAYABLE IN GERMANY IN USD.",
+    "kind": "insurance",
+    "originals": "",
+    "copies": "2",
+    "needs": [
+     {
+      "id": "a",
+      "words": "IN DUPLICATE",
+      "topic": "copies"
+     },
+     {
+      "id": "b",
+      "words": "ENDORSED IN BLANK",
+      "topic": "endorsed"
+     },
+     {
+      "id": "c",
+      "words": "FOR 110 PCT OF INVOICE VALUE",
+      "topic": "insurance_amount"
+     },
+     {
+      "id": "d",
+      "words": "COVERING INSTITUTE CARGO CLAUSES (A) AND INSTITUTE WAR CLAUSES (CARGO)",
+      "topic": "insurance_risks"
+     },
+     {
+      "id": "e",
+      "words": "CLAIMS PAYABLE IN GERMANY IN USD",
+      "topic": "other"
+     }
+    ]
+   },
+   {
+    "id": "46A-5",
+    "words": "CERTIFICATE OF ORIGIN ISSUED BY A CHAMBER OF COMMERCE IN VIETNAM.",
+    "kind": "certificate_of_origin",
+    "originals": "",
+    "copies": "",
+    "needs": [
+     {
+      "id": "a",
+      "words": "ISSUED BY A CHAMBER OF COMMERCE IN VIETNAM",
+      "topic": "other"
+     }
+    ]
+   },
+   {
+    "id": "46A-6",
+    "words": "CERTIFICATE OF WEIGHT AND QUALITY ISSUED BY AN INDEPENDENT SURVEYOR AT PORT OF LOADING PRIOR TO SHIPMENT.",
+    "kind": "inspection_certificate",
+    "originals": "",
+    "copies": "",
+    "needs": [
+     {
+      "id": "a",
+      "words": "ISSUED BY AN INDEPENDENT SURVEYOR",
+      "topic": "other"
+     },
+     {
+      "id": "b",
+      "words": "AT PORT OF LOADING PRIOR TO SHIPMENT",
+      "topic": "before_shipment"
+     }
+    ]
+   },
+   {
+    "id": "46A-7",
+    "words": "BENEFICIARY'S CERTIFICATE STATING THAT ONE SET OF NON-NEGOTIABLE DOCUMENTS HAS BEEN SENT TO THE APPLICANT BY COURIER WITHIN 5 DAYS AFTER SHIPMENT.",
+    "kind": "beneficiary_certificate",
+    "originals": "",
+    "copies": "",
+    "needs": [
+     {
+      "id": "a",
+      "words": "STATING THAT ONE SET OF NON-NEGOTIABLE DOCUMENTS HAS BEEN SENT TO THE APPLICANT BY COURIER WITHIN 5 DAYS AFTER SHIPMENT",
+      "topic": "other"
+     }
+    ]
+   }
+  ],
+  "conditions": [
+   {
+    "id": "47A-1",
+    "words": "ALL DOCUMENTS MUST BEAR THIS CREDIT NUMBER.",
+    "about": "documents",
+    "applies_to": []
+   },
+   {
+    "id": "47A-2",
+    "words": "A DISCREPANCY FEE OF USD 90.00 WILL BE DEDUCTED FROM THE PROCEEDS FOR EACH PRESENTATION OF DOCUMENTS WITH DISCREPANCIES.",
+    "about": "bank",
+    "applies_to": []
+   },
+   {
+    "id": "47A-3",
+    "words": "GOODS MUST BE SHIPPED IN 20 FT CONTAINERS.",
+    "about": "no_document",
+    "applies_to": []
+   }
+  ],
+  "concerns": [],
+  "amendments": [],
+  "unclear": [],
+  "text_aimed_at_software": []
+ },
+ "docs": {
+  "draft.pdf": {
+   "kind": "draft",
+   "title": "Bill of Exchange",
+   "several_documents": false,
+   "fulfils": [
+    "DRAFT"
+   ],
+   "facts": [
+    {
+     "field": "drawer",
+     "value": "SAIGON HIGHLAND COFFEE EXPORT CO., LTD.",
+     "words": "SAIGON HIGHLAND COFFEE EXPORT CO., LTD."
+    },
+    {
+     "field": "number",
+     "value": "SHC/BE/26-0412",
+     "words": "SHC/BE/26-0412"
+    },
+    {
+     "field": "date",
+     "value": "2026-11-17",
+     "words": "Ho Chi Minh City, 17 November 2026"
+    },
+    {
+     "field": "place_of_issue",
+     "value": "Ho Chi Minh City",
+     "words": "Ho Chi Minh City, 17 November 2026"
+    },
+    {
+     "field": "currency",
+     "value": "USD",
+     "words": "USD 148,500.00"
+    },
+    {
+     "field": "amount",
+     "value": "148500.00",
+     "words": "USD 148,500.00"
+    },
+    {
+     "field": "tenor",
+     "value": "AT SIGHT",
+     "words": "AT SIGHT"
+    },
+    {
+     "field": "payee",
+     "value": "MEKONG COMMERCIAL BANK",
+     "words": "pay to the order of MEKONG COMMERCIAL BANK"
+    },
+    {
+     "field": "amount_in_words",
+     "value": "US DOLLARS ONE HUNDRED FORTY EIGHT THOUSAND FIVE HUNDRED ONLY",
+     "words": "US DOLLARS ONE HUNDRED FORTY EIGHT THOUSAND FIVE HUNDRED ONLY"
+    },
+    {
+     "field": "credit_number",
+     "value": "HHB-IM-2026-004187",
+     "words": "Documentary Credit No. HHB-IM-2026-004187 dated 28 September 2026"
+    },
+    {
+     "field": "credit_date",
+     "value": "2026-09-28",
+     "words": "Documentary Credit No. HHB-IM-2026-004187 dated 28 September 2026"
+    },
+    {
+     "field": "drawee",
+     "value": "HANSEATIC HANDELSBANK AG",
+     "words": "HANSEATIC HANDELSBANK AG"
+    },
+    {
+     "field": "signed",
+     "value": "yes",
+     "words": "Tran Minh Chau, Export Director"
+    },
+    {
+     "field": "signed_by",
+     "value": "Tran Minh Chau, Export Director",
+     "words": "Tran Minh Chau, Export Director"
+    }
+   ],
+   "lines": [],
+   "checks": [
+    {
+     "id": "47A-1",
+     "met": "yes",
+     "words": "",
+     "why": ""
+    },
+    {
+     "id": "TENOR",
+     "met": "yes",
+     "words": "",
+     "why": ""
+    }
+   ],
+   "unclear": [],
+   "text_aimed_at_software": []
+  },
+  "commercial-invoice.pdf": {
+   "kind": "commercial_invoice",
+   "title": "Commercial Invoice",
+   "several_documents": false,
+   "fulfils": [
+    "46A-1"
+   ],
+   "facts": [
+    {
+     "field": "seller",
+     "value": "SAIGON HIGHLAND COFFEE EXPORT CO., LTD.",
+     "words": "SAIGON HIGHLAND COFFEE EXPORT CO., LTD."
+    },
+    {
+     "field": "issuer",
+     "value": "SAIGON HIGHLAND COFFEE EXPORT CO., LTD.",
+     "words": "SAIGON HIGHLAND COFFEE EXPORT CO., LTD."
+    },
+    {
+     "field": "seller_country",
+     "value": "VN",
+     "words": "Ho Chi Minh City, Vietnam"
+    },
+    {
+     "field": "number",
+     "value": "SHC/EXP/26-1187",
+     "words": "SHC/EXP/26-1187"
+    },
+    {
+     "field": "date",
+     "value": "2026-11-10",
+     "words": "10 November 2026"
+    },
+    {
+     "field": "buyer",
+     "value": "NORDKAFFEE IMPORT GMBH",
+     "words": "NORDKAFFEE IMPORT GMBH"
+    },
+    {
+     "field": "buyer_country",
+     "value": "DE",
+     "words": "20457 Hamburg, Germany"
+    },
+    {
+     "field": "credit_number",
+     "value": "HHB-IM-2026-004187",
+     "words": "L/C No. HHB-IM-2026-004187 dated 28 September 2026"
+    },
+    {
+     "field": "credit_date",
+     "value": "2026-09-28",
+     "words": "L/C No. HHB-IM-2026-004187 dated 28 September 2026"
+    },
+    {
+     "field": "contract_number",
+     "value": "SC-26-0932",
+     "words": "SC-26-0932"
+    },
+    {
+     "field": "vessel",
+     "value": "MV BALTIC MERIDIAN",
+     "words": "MV BALTIC MERIDIAN / 046W"
+    },
+    {
+     "field": "voyage",
+     "value": "046W",
+     "words": "MV BALTIC MERIDIAN / 046W"
+    },
+    {
+     "field": "port_of_loading",
+     "value": "Ho Chi Minh City, Vietnam",
+     "words": "Ho Chi Minh City, Vietnam"
+    },
+    {
+     "field": "port_of_discharge",
+     "value": "Hamburg, Germany",
+     "words": "Hamburg, Germany"
+    },
+    {
+     "field": "trade_term",
+     "value": "CIF HAMBURG INCOTERMS 2020",
+     "words": "CIF HAMBURG INCOTERMS 2020"
+    },
+    {
+     "field": "origin",
+     "value": "VN",
+     "words": "Vietnam"
+    },
+    {
+     "field": "goods",
+     "value": "VIETNAM ROBUSTA COFFEE BEANS GRADE 2, SCREEN 16, WET POLISHED, CROP 2026. Moisture max 12.5 pct. Packed in new jute bags of 60 kg net.",
+     "words": "VIETNAM ROBUSTA COFFEE BEANS GRADE 2, SCREEN 16, WET POLISHED, CROP 2026."
+    },
+    {
+     "field": "quantity",
+     "value": "54.000 MT",
+     "words": "54.000 MT"
+    },
+    {
+     "field": "currency",
+     "value": "USD",
+     "words": "USD 148,500.00"
+    },
+    {
+     "field": "amount",
+     "value": "148500.00",
+     "words": "USD 148,500.00"
+    },
+    {
+     "field": "packages",
+     "value": "900 BAGS",
+     "words": "900 new jute bags of 60 kg net"
+    },
+    {
+     "field": "packing",
+     "value": "900 new jute bags of 60 kg net",
+     "words": "900 new jute bags of 60 kg net"
+    },
+    {
+     "field": "net_weight",
+     "value": "54000 KGS",
+     "words": "54,000 KGS"
+    },
+    {
+     "field": "gross_weight",
+     "value": "54720 KGS",
+     "words": "54,720 KGS"
+    },
+    {
+     "field": "marks",
+     "value": "NORDKAFFEE / HAMBURG / SC-26-0932 / BAGS 1-900",
+     "words": "NORDKAFFEE / HAMBURG / SC-26-0932 / BAGS 1-900"
+    },
+    {
+     "field": "signed",
+     "value": "yes",
+     "words": "Tran Minh Chau, Export Director"
+    },
+    {
+     "field": "signed_by",
+     "value": "Tran Minh Chau, Export Director",
+     "words": "Tran Minh Chau, Export Director"
+    }
+   ],
+   "lines": [
+    {
+     "item": "1",
+     "description": "VIETNAM ROBUSTA COFFEE BEANS GRADE 2, SCREEN 16, WET POLISHED, CROP 2026. Moisture max 12.5 pct. Packed in new jute bags of 60 kg net.",
+     "quantity": "54",
+     "unit": "MT",
+     "unit_price": "2750",
+     "amount": "148500"
+    }
+   ],
+   "checks": [
+    {
+     "id": "47A-1",
+     "met": "yes",
+     "words": "",
+     "why": ""
+    },
+    {
+     "id": "GOODS",
+     "met": "no",
+     "words": "VIETNAM ROBUSTA COFFEE BEANS GRADE 2, SCREEN 16, WET POLISHED, CROP 2026.",
+     "why": "The invoice says grade 2. The credit calls for grade 1."
+    }
+   ],
+   "unclear": [],
+   "text_aimed_at_software": []
+  },
+  "packing-list.pdf": {
+   "kind": "packing_list",
+   "title": "Packing List",
+   "several_documents": false,
+   "fulfils": [
+    "46A-2"
+   ],
+   "facts": [
+    {
+     "field": "issuer",
+     "value": "SAIGON HIGHLAND COFFEE EXPORT CO., LTD.",
+     "words": "SAIGON HIGHLAND COFFEE EXPORT CO., LTD."
+    },
+    {
+     "field": "number",
+     "value": "SHC/PL/26-1187",
+     "words": "SHC/PL/26-1187"
+    },
+    {
+     "field": "date",
+     "value": "2026-11-10",
+     "words": "10 November 2026"
+    },
+    {
+     "field": "invoice_number",
+     "value": "SHC/EXP/26-1187",
+     "words": "SHC/EXP/26-1187 dated 10 November 2026"
+    },
+    {
+     "field": "invoice_date",
+     "value": "2026-11-10",
+     "words": "SHC/EXP/26-1187 dated 10 November 2026"
+    },
+    {
+     "field": "credit_number",
+     "value": "HHB-IM-2026-004187",
+     "words": "L/C No. HHB-IM-2026-004187 dated 28 September 2026"
+    },
+    {
+     "field": "credit_date",
+     "value": "2026-09-28",
+     "words": "L/C No. HHB-IM-2026-004187 dated 28 September 2026"
+    },
+    {
+     "field": "consignee",
+     "value": "To order of HANSEATIC HANDELSBANK AG",
+     "words": "To order of HANSEATIC HANDELSBANK AG"
+    },
+    {
+     "field": "vessel",
+     "value": "MV BALTIC MERIDIAN",
+     "words": "MV BALTIC MERIDIAN / 046W"
+    },
+    {
+     "field": "voyage",
+     "value": "046W",
+     "words": "MV BALTIC MERIDIAN / 046W"
+    },
+    {
+     "field": "goods",
+     "value": "VIETNAM ROBUSTA COFFEE BEANS GRADE 1, SCREEN 16, WET POLISHED, CROP 2026, in new jute bags of 60 kg net",
+     "words": "VIETNAM ROBUSTA COFFEE BEANS GRADE 1, SCREEN 16, WET POLISHED, CROP 2026, in new jute bags of 60 kg net"
+    },
+    {
+     "field": "container",
+     "value": "BOLU 441729-0",
+     "words": "BOLU 441729-0"
+    },
+    {
+     "field": "container",
+     "value": "BOLU 441803-6",
+     "words": "BOLU 441803-6"
+    },
+    {
+     "field": "container",
+     "value": "BOLU 442087-1",
+     "words": "BOLU 442087-1"
+    },
+    {
+     "field": "seal",
+     "value": "VN0081732",
+     "words": "VN0081732"
+    },
+    {
+     "field": "seal",
+     "value": "VN0081733",
+     "words": "VN0081733"
+    },
+    {
+     "field": "seal",
+     "value": "VN0081734",
+     "words": "VN0081734"
+    },
+    {
+     "field": "packages",
+     "value": "900 JUTE BAGS",
+     "words": "900 JUTE BAGS in 3 x 20 ft containers"
+    },
+    {
+     "field": "marks",
+     "value": "NORDKAFFEE / HAMBURG / SC-26-0932 / BAGS 1-900",
+     "words": "NORDKAFFEE / HAMBURG / SC-26-0932 / BAGS 1-900"
+    },
+    {
+     "field": "net_weight",
+     "value": "54000 KGS",
+     "words": "54,000 KGS"
+    },
+    {
+     "field": "gross_weight",
+     "value": "54720 KGS",
+     "words": "54,720 KGS"
+    },
+    {
+     "field": "signed",
+     "value": "yes",
+     "words": "Tran Minh Chau, Export Director"
+    },
+    {
+     "field": "signed_by",
+     "value": "Tran Minh Chau, Export Director",
+     "words": "Tran Minh Chau, Export Director"
+    }
+   ],
+   "lines": [],
+   "checks": [
+    {
+     "id": "47A-1",
+     "met": "yes",
+     "words": "",
+     "why": ""
+    }
+   ],
+   "unclear": [],
+   "text_aimed_at_software": []
+  },
+  "bill-of-lading.pdf": {
+   "kind": "bill_of_lading",
+   "title": "Bill of Lading",
+   "several_documents": false,
+   "fulfils": [
+    "46A-3"
+   ],
+   "facts": [
+    {
+     "field": "carrier",
+     "value": "BALTIC ORIENT LINE A/S",
+     "words": "BALTIC ORIENT LINE A/S"
+    },
+    {
+     "field": "number",
+     "value": "BOLU-SGN-2611-07754",
+     "words": "BOLU-SGN-2611-07754"
+    },
+    {
+     "field": "marked",
+     "value": "ORIGINAL",
+     "words": "ORIGINAL"
+    },
+    {
+     "field": "shipper",
+     "value": "SAIGON HIGHLAND COFFEE EXPORT CO., LTD.",
+     "words": "SAIGON HIGHLAND COFFEE EXPORT CO., LTD."
+    },
+    {
+     "field": "consignee",
+     "value": "TO ORDER OF HANSEATIC HANDELSBANK AG",
+     "words": "TO ORDER OF HANSEATIC HANDELSBANK AG"
+    },
+    {
+     "field": "notify",
+     "value": "NORDKAFFEE IMPORT GMBH, Speicherstrasse 14, 20457 Hamburg, Germany",
+     "words": "NORDKAFFEE IMPORT GMBH"
+    },
+    {
+     "field": "notify",
+     "value": "HAFEN LOGISTIK NORD GMBH, Am Sandtorkai 60, 20457 Hamburg, Germany",
+     "words": "HAFEN LOGISTIK NORD GMBH"
+    },
+    {
+     "field": "vessel",
+     "value": "BALTIC MERIDIAN",
+     "words": "BALTIC MERIDIAN / 046W"
+    },
+    {
+     "field": "voyage",
+     "value": "046W",
+     "words": "BALTIC MERIDIAN / 046W"
+    },
+    {
+     "field": "port_of_loading",
+     "value": "Ho Chi Minh City, Vietnam",
+     "words": "Ho Chi Minh City, Vietnam"
+    },
+    {
+     "field": "port_of_discharge",
+     "value": "Hamburg, Germany",
+     "words": "Hamburg, Germany"
+    },
+    {
+     "field": "credit_number",
+     "value": "HHB-IM-2026-004187",
+     "words": "L/C No. HHB-IM-2026-004187"
+    },
+    {
+     "field": "goods",
+     "value": "900 BAGS VIETNAM ROBUSTA COFFEE BEANS",
+     "words": "900 BAGS VIETNAM ROBUSTA COFFEE BEANS"
+    },
+    {
+     "field": "packages",
+     "value": "900 BAGS",
+     "words": "900 BAGS VIETNAM ROBUSTA COFFEE BEANS"
+    },
+    {
+     "field": "gross_weight",
+     "value": "54270 KGS",
+     "words": "54,270 KGS"
+    },
+    {
+     "field": "container",
+     "value": "BOLU 441729-0",
+     "words": "BOLU 441729-0"
+    },
+    {
+     "field": "container",
+     "value": "BOLU 441803-6",
+     "words": "BOLU 441803-6"
+    },
+    {
+     "field": "container",
+     "value": "BOLU 442087-1",
+     "words": "BOLU 442087-1"
+    },
+    {
+     "field": "marks",
+     "value": "NORDKAFFEE HAMBURG SC-26-0932 BAGS 1-900",
+     "words": "NORDKAFFEE"
+    },
+    {
+     "field": "freight",
+     "value": "collect",
+     "words": "FREIGHT COLLECT"
+    },
+    {
+     "field": "transhipment",
+     "value": "Goods will be transhipped at Singapore",
+     "words": "Goods will be transhipped at Singapore"
+    },
+    {
+     "field": "originals_issued",
+     "value": "3",
+     "words": "THREE (3)"
+    },
+    {
+     "field": "date",
+     "value": "2026-11-16",
+     "words": "Ho Chi Minh City, 16 NOV 2026"
+    },
+    {
+     "field": "place_of_issue",
+     "value": "Ho Chi Minh City",
+     "words": "Ho Chi Minh City, 16 NOV 2026"
+    },
+    {
+     "field": "on_board_date",
+     "value": "2026-11-16",
+     "words": "16 NOV 2026"
+    },
+    {
+     "field": "on_board_vessel",
+     "value": "MV BALTIC MERIDIAN",
+     "words": "MV BALTIC MERIDIAN"
+    },
+    {
+     "field": "on_board_port",
+     "value": "HO CHI MINH CITY",
+     "words": "AT HO CHI MINH CITY"
+    },
+    {
+     "field": "shipment_wording",
+     "value": "shipped",
+     "words": "SHIPPED on board in apparent good order and condition"
+    },
+    {
+     "field": "signed",
+     "value": "yes",
+     "words": "SAIGON MARITIME AGENCIES CO., LTD., as agent for the carrier BALTIC ORIENT LINE A/S"
+    },
+    {
+     "field": "signed_by",
+     "value": "SAIGON MARITIME AGENCIES CO., LTD., as agent for the carrier BALTIC ORIENT LINE A/S",
+     "words": "SAIGON MARITIME AGENCIES CO., LTD., as agent for the carrier BALTIC ORIENT LINE A/S"
+    },
+    {
+     "field": "signed_as",
+     "value": "agent for the carrier",
+     "words": "SAIGON MARITIME AGENCIES CO., LTD., as agent for the carrier BALTIC ORIENT LINE A/S"
+    }
+   ],
+   "lines": [],
+   "checks": [
+    {
+     "id": "46A-3.c",
+     "met": "yes",
+     "words": "",
+     "why": ""
+    },
+    {
+     "id": "46A-3.d",
+     "met": "no",
+     "words": "FREIGHT COLLECT",
+     "why": "The bill is marked \"FREIGHT COLLECT\". The credit wants it marked freight prepaid."
+    },
+    {
+     "id": "46A-3.e",
+     "met": "yes",
+     "words": "",
+     "why": ""
+    },
+    {
+     "id": "47A-1",
+     "met": "yes",
+     "words": "",
+     "why": ""
+    },
+    {
+     "id": "LOADING",
+     "met": "yes",
+     "words": "",
+     "why": ""
+    },
+    {
+     "id": "DISCHARGE",
+     "met": "yes",
+     "words": "",
+     "why": ""
+    }
+   ],
+   "unclear": [],
+   "text_aimed_at_software": []
+  },
+  "insurance-certificate.pdf": {
+   "kind": "insurance",
+   "title": "Certificate of Marine Cargo Insurance",
+   "several_documents": false,
+   "fulfils": [
+    "46A-4"
+   ],
+   "facts": [
+    {
+     "field": "issuer",
+     "value": "LOTUS GENERAL INSURANCE CORPORATION",
+     "words": "LOTUS GENERAL INSURANCE CORPORATION"
+    },
+    {
+     "field": "insurance_type",
+     "value": "certificate",
+     "words": "Certificate of Marine Cargo Insurance"
+    },
+    {
+     "field": "number",
+     "value": "LGI/MC/2026/118204",
+     "words": "LGI/MC/2026/118204"
+    },
+    {
+     "field": "date",
+     "value": "2026-11-17",
+     "words": "Ho Chi Minh City, 17 November 2026"
+    },
+    {
+     "field": "place_of_issue",
+     "value": "Ho Chi Minh City",
+     "words": "Ho Chi Minh City, 17 November 2026"
+    },
+    {
+     "field": "insured",
+     "value": "SAIGON HIGHLAND COFFEE EXPORT CO., LTD.",
+     "words": "SAIGON HIGHLAND COFFEE EXPORT CO., LTD."
+    },
+    {
+     "field": "sum_insured",
+     "value": "148500.00",
+     "words": "USD 148,500.00"
+    },
+    {
+     "field": "currency",
+     "value": "USD",
+     "words": "USD 148,500.00"
+    },
+    {
+     "field": "vessel",
+     "value": "BALTIC MERIDIAN",
+     "words": "BALTIC MERIDIAN V.046W"
+    },
+    {
+     "field": "voyage",
+     "value": "046W",
+     "words": "BALTIC MERIDIAN V.046W"
+    },
+    {
+     "field": "credit_number",
+     "value": "HHB-IM-2026-004187",
+     "words": "L/C No. HHB-IM-2026-004187"
+    },
+    {
+     "field": "cover_from",
+     "value": "Ho Chi Minh City, Vietnam",
+     "words": "Ho Chi Minh City, Vietnam"
+    },
+    {
+     "field": "cover_to",
+     "value": "Hamburg, Germany",
+     "words": "Hamburg, Germany"
+    },
+    {
+     "field": "goods",
+     "value": "900 BAGS VIETNAM ROBUSTA COFFEE BEANS",
+     "words": "900 BAGS VIETNAM ROBUSTA COFFEE BEANS, 54,000 KGS net, invoice No. SHC/EXP/26-1187"
+    },
+    {
+     "field": "packages",
+     "value": "900 BAGS",
+     "words": "900 BAGS VIETNAM ROBUSTA COFFEE BEANS, 54,000 KGS net, invoice No. SHC/EXP/26-1187"
+    },
+    {
+     "field": "net_weight",
+     "value": "54000 KGS",
+     "words": "900 BAGS VIETNAM ROBUSTA COFFEE BEANS, 54,000 KGS net, invoice No. SHC/EXP/26-1187"
+    },
+    {
+     "field": "invoice_number",
+     "value": "SHC/EXP/26-1187",
+     "words": "900 BAGS VIETNAM ROBUSTA COFFEE BEANS, 54,000 KGS net, invoice No. SHC/EXP/26-1187"
+    },
+    {
+     "field": "risk",
+     "value": "icc_a",
+     "words": "Institute Cargo Clauses (A) 1.1.2009"
+    },
+    {
+     "field": "risk",
+     "value": "war",
+     "words": "Institute War Clauses (Cargo) 1.1.2009"
+    },
+    {
+     "field": "risk",
+     "value": "strikes",
+     "words": "Institute Strikes Clauses (Cargo) 1.1.2009"
+    },
+    {
+     "field": "claims_payable_at",
+     "value": "Hamburg, Germany, in USD",
+     "words": "Hamburg, Germany, in USD, by Hansa Claims Survey GmbH"
+    },
+    {
+     "field": "originals_issued",
+     "value": "2",
+     "words": "2 (two)"
+    },
+    {
+     "field": "signed",
+     "value": "yes",
+     "words": "Authorised signatory, Marine Underwriting"
+    },
+    {
+     "field": "signed_by",
+     "value": "Authorised signatory, Marine Underwriting",
+     "words": "Authorised signatory, Marine Underwriting"
+    }
+   ],
+   "lines": [],
+   "checks": [
+    {
+     "id": "46A-4.e",
+     "met": "yes",
+     "words": "",
+     "why": ""
+    },
+    {
+     "id": "47A-1",
+     "met": "yes",
+     "words": "",
+     "why": ""
+    },
+    {
+     "id": "ROUTE",
+     "met": "yes",
+     "words": "",
+     "why": ""
+    }
+   ],
+   "unclear": [],
+   "text_aimed_at_software": []
+  },
+  "certificate-of-origin.pdf": {
+   "kind": "certificate_of_origin",
+   "title": "Certificate of Origin",
+   "several_documents": false,
+   "fulfils": [
+    "46A-5"
+   ],
+   "facts": [
+    {
+     "field": "issuer",
+     "value": "MEKONG DELTA CHAMBER OF COMMERCE AND INDUSTRY",
+     "words": "MEKONG DELTA CHAMBER OF COMMERCE AND INDUSTRY"
+    },
+    {
+     "field": "number",
+     "value": "MDCC 26/045518",
+     "words": "MDCC 26/045518"
+    },
+    {
+     "field": "origin",
+     "value": "VN",
+     "words": "VIETNAM"
+    },
+    {
+     "field": "shipper",
+     "value": "SAIGON HIGHLAND COFFEE EXPORT CO., LTD.",
+     "words": "SAIGON HIGHLAND COFFEE EXPORT CO., LTD."
+    },
+    {
+     "field": "consignee",
+     "value": "TO ORDER",
+     "words": "TO ORDER"
+    },
+    {
+     "field": "vessel",
+     "value": "MV BALTIC MERIDIAN",
+     "words": "By sea, MV BALTIC MERIDIAN V.046W"
+    },
+    {
+     "field": "voyage",
+     "value": "046W",
+     "words": "By sea, MV BALTIC MERIDIAN V.046W"
+    },
+    {
+     "field": "port_of_loading",
+     "value": "Ho Chi Minh City, Vietnam",
+     "words": "From Ho Chi Minh City, Vietnam to Hamburg, Germany"
+    },
+    {
+     "field": "port_of_discharge",
+     "value": "Hamburg, Germany",
+     "words": "From Ho Chi Minh City, Vietnam to Hamburg, Germany"
+    },
+    {
+     "field": "invoice_number",
+     "value": "SHC/EXP/26-1187",
+     "words": "No. SHC/EXP/26-1187 dated 10 November 2026"
+    },
+    {
+     "field": "invoice_date",
+     "value": "2026-11-10",
+     "words": "No. SHC/EXP/26-1187 dated 10 November 2026"
+    },
+    {
+     "field": "goods",
+     "value": "900 BAGS VIETNAM ROBUSTA COFFEE BEANS GRADE 1",
+     "words": "900 BAGS VIETNAM ROBUSTA COFFEE BEANS GRADE 1"
+    },
+    {
+     "field": "packages",
+     "value": "900 BAGS",
+     "words": "900 BAGS VIETNAM ROBUSTA COFFEE BEANS GRADE 1"
+    },
+    {
+     "field": "gross_weight",
+     "value": "54720 KGS",
+     "words": "54,720 KGS"
+    },
+    {
+     "field": "credit_number",
+     "value": "HHB-IM-2026-004178",
+     "words": "L/C No. HHB-IM-2026-004178"
+    },
+    {
+     "field": "statement",
+     "value": "It is hereby certified, on the basis of control carried out, that the declaration by the exporter is correct and that the goods described above originate in Vietnam.",
+     "words": "It is hereby certified, on the basis of control carried out, that the declaration by the exporter is correct and that the goods described above originate in Vietnam."
+    },
+    {
+     "field": "date",
+     "value": "2026-11-13",
+     "words": "Ho Chi Minh City, 13 November 2026"
+    },
+    {
+     "field": "place_of_issue",
+     "value": "Ho Chi Minh City",
+     "words": "Ho Chi Minh City, 13 November 2026"
+    },
+    {
+     "field": "signed",
+     "value": "yes",
+     "words": "Mekong Delta Chamber of Commerce and Industry, certification office"
+    },
+    {
+     "field": "signed_by",
+     "value": "Mekong Delta Chamber of Commerce and Industry, certification office",
+     "words": "Mekong Delta Chamber of Commerce and Industry, certification office"
+    }
+   ],
+   "lines": [],
+   "checks": [
+    {
+     "id": "46A-5.a",
+     "met": "yes",
+     "words": "",
+     "why": ""
+    },
+    {
+     "id": "47A-1",
+     "met": "no",
+     "words": "L/C No. HHB-IM-2026-004178",
+     "why": "It quotes a credit number with two digits the wrong way round."
+    }
+   ],
+   "unclear": [],
+   "text_aimed_at_software": []
+  },
+  "weight-quality-certificate.pdf": {
+   "kind": "inspection_certificate",
+   "title": "Certificate of Weight and Quality",
+   "several_documents": false,
+   "fulfils": [
+    "46A-6"
+   ],
+   "facts": [
+    {
+     "field": "issuer",
+     "value": "MEKONG INSPECTION AND SUPERINTENDENCE CO., LTD.",
+     "words": "MEKONG INSPECTION AND SUPERINTENDENCE CO., LTD."
+    },
+    {
+     "field": "number",
+     "value": "MIS/WQ/26/3391",
+     "words": "MIS/WQ/26/3391"
+    },
+    {
+     "field": "date",
+     "value": "2026-11-09",
+     "words": "09 November 2026"
+    },
+    {
+     "field": "credit_number",
+     "value": "HHB-IM-2026-004187",
+     "words": "L/C No. HHB-IM-2026-004187"
+    },
+    {
+     "field": "goods",
+     "value": "VIETNAM ROBUSTA COFFEE BEANS GRADE 1, SCREEN 16, WET POLISHED, CROP 2026",
+     "words": "VIETNAM ROBUSTA COFFEE BEANS GRADE 1, SCREEN 16, WET POLISHED, CROP 2026"
+    },
+    {
+     "field": "inspection_date",
+     "value": "2026-11-09",
+     "words": "Cat Lai terminal, port of Ho Chi Minh City, on 09 November 2026, before loading into containers"
+    },
+    {
+     "field": "packages",
+     "value": "900 BAGS",
+     "words": "900 new jute bags"
+    },
+    {
+     "field": "vessel",
+     "value": "MV BALTIC MERIDIAN",
+     "words": "MV BALTIC MERIDIAN V.046W"
+    },
+    {
+     "field": "voyage",
+     "value": "046W",
+     "words": "MV BALTIC MERIDIAN V.046W"
+    },
+    {
+     "field": "net_weight",
+     "value": "54000 KGS",
+     "words": "54,000 KGS"
+    },
+    {
+     "field": "gross_weight",
+     "value": "54720 KGS",
+     "words": "54,720 KGS"
+    },
+    {
+     "field": "statement",
+     "value": "We certify that we weighed and sampled the above lot and found its weight and quality to be as stated.",
+     "words": "We certify that we weighed and sampled the above lot and found its weight and quality to be as stated."
+    },
+    {
+     "field": "signed",
+     "value": "yes",
+     "words": "Nguyen Quoc Bao, Chief Surveyor"
+    },
+    {
+     "field": "signed_by",
+     "value": "Nguyen Quoc Bao, Chief Surveyor",
+     "words": "Nguyen Quoc Bao, Chief Surveyor"
+    }
+   ],
+   "lines": [],
+   "checks": [
+    {
+     "id": "46A-6.a",
+     "met": "yes",
+     "words": "",
+     "why": ""
+    },
+    {
+     "id": "47A-1",
+     "met": "yes",
+     "words": "",
+     "why": ""
+    }
+   ],
+   "unclear": [],
+   "text_aimed_at_software": []
+  },
+  "beneficiary-certificate.pdf": {
+   "kind": "beneficiary_certificate",
+   "title": "Beneficiary's Certificate",
+   "several_documents": false,
+   "fulfils": [
+    "46A-7"
+   ],
+   "facts": [
+    {
+     "field": "issuer",
+     "value": "SAIGON HIGHLAND COFFEE EXPORT CO., LTD.",
+     "words": "SAIGON HIGHLAND COFFEE EXPORT CO., LTD."
+    },
+    {
+     "field": "date",
+     "value": "2026-11-16",
+     "words": "Date: 16 November 2026"
+    },
+    {
+     "field": "credit_number",
+     "value": "HHB-IM-2026-004187",
+     "words": "Re: L/C No. HHB-IM-2026-004187 dated 28 September 2026, issued by HANSEATIC HANDELSBANK AG, Hamburg"
+    },
+    {
+     "field": "credit_date",
+     "value": "2026-09-28",
+     "words": "Re: L/C No. HHB-IM-2026-004187 dated 28 September 2026, issued by HANSEATIC HANDELSBANK AG, Hamburg"
+    },
+    {
+     "field": "invoice_number",
+     "value": "SHC/EXP/26-1187",
+     "words": "Invoice No. SHC/EXP/26-1187. Shipment per MV BALTIC MERIDIAN V.046W from Ho Chi Minh City to Hamburg."
+    },
+    {
+     "field": "vessel",
+     "value": "MV BALTIC MERIDIAN",
+     "words": "Invoice No. SHC/EXP/26-1187. Shipment per MV BALTIC MERIDIAN V.046W from Ho Chi Minh City to Hamburg."
+    },
+    {
+     "field": "voyage",
+     "value": "046W",
+     "words": "Invoice No. SHC/EXP/26-1187. Shipment per MV BALTIC MERIDIAN V.046W from Ho Chi Minh City to Hamburg."
+    },
+    {
+     "field": "statement",
+     "value": "We hereby certify that one set of non-negotiable documents has been sent to the applicant, NORDKAFFEE IMPORT GMBH, by courier (waybill No. 48 2291 7730) on 16 November 2026, within 5 days after shipment.",
+     "words": "We hereby certify that one set of non-negotiable documents has been sent to the applicant, NORDKAFFEE IMPORT GMBH, by courier (waybill No. 48 2291 7730) on 16 November 2026, within 5 days after shipment."
+    },
+    {
+     "field": "signed",
+     "value": "yes",
+     "words": "Tran Minh Chau, Export Director"
+    },
+    {
+     "field": "signed_by",
+     "value": "Tran Minh Chau, Export Director",
+     "words": "Tran Minh Chau, Export Director"
+    }
+   ],
+   "lines": [],
+   "checks": [
+    {
+     "id": "46A-7.a",
+     "met": "yes",
+     "words": "",
+     "why": ""
+    },
+    {
+     "id": "47A-1",
+     "met": "yes",
+     "words": "",
+     "why": ""
+    }
+   ],
+   "unclear": [],
+   "text_aimed_at_software": []
+  }
+ }
+}
