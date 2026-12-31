@@ -19,7 +19,7 @@ About 70% of documents presented under letters of credit were refused the first 
 You need [Node.js](https://nodejs.org) 22.18 or newer. The demo needs no account and sends nothing anywhere.
 
 ```bash
-git clone https://github.com/sha-shank-03/trade-document-checker.git
+git clone https://github.com/moonbyteai/trade-document-checker.git
 cd trade-document-checker
 npm install
 npm run demo
